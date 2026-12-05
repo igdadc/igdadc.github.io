@@ -1,0 +1,250 @@
+[
+    {
+        "title": "District Arcade 2026",
+        "category": "event",
+        "type": "showcase",
+        "start": "2026-11-14",
+        "image": "districtarcadeEnlarged.png",
+        "location": "MLK Library, Washington DC",
+        "description": "Our yearly showcase of games from Maryland, Virginia, and Washington, D.C., held in partnership with the D.C. Public Library, with 30+ local developers.",
+        "links": [
+            { "label": "Event page", "href": "districtarcade.html" }
+        ]
+    },
+    {
+        "title": "Play at the Library @ Dorothy I. Height Library",
+        "category": "event",
+        "type": "showcase",
+        "start": "2026-06-27",
+        "location": "Dorothy I. Height Library, Washington DC",
+        "description": "A smaller scale showcase where local developers brought their games to a neighborhood library.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/313617897/" }
+        ]
+    },
+    {
+        "title": "District Jam VII",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2026-06-12",
+        "image": "DistrictJamMascot.png",
+        "description": "Our annual game jam. Theme: From Above.",
+        "links": [
+            { "label": "Itch.io jam page", "href": "https://itch.io/jam/district-jam-7" }
+        ]
+    },
+    {
+        "title": "Cherry Blossom Arcade 2026",
+        "category": "event",
+        "type": "showcase",
+        "start": "2026-04-18",
+        "image": "CherryBlossom2026.webp",
+        "location": "MLK Library, Washington DC",
+        "description": "Our spring indie showcase, a smaller version of District Arcade.",
+        "links": [
+            { "label": "Event page", "href": "cherryblossomarcade.html" }
+        ]
+    },
+    {
+        "title": "Play at the Library @ Lamond-Riggs Library",
+        "category": "event",
+        "type": "showcase",
+        "start": "2026-03-14",
+        "location": "Lamond-Riggs Library, Washington DC",
+        "description": "A smaller scale showcase where local developers brought their games to a neighborhood library.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/313461872/" }
+        ]
+    },
+    {
+        "title": "Global Game Jam 2026 @ GMU",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2026-01-30",
+        "location": "George Mason University",
+        "description": "IGDA DC hosted a Global Game Jam site at George Mason University.",
+        "links": [
+            { "label": "Jam site", "href": "https://globalgamejam.org/jam-sites/2026/igda-dc-george-mason-university-2026" }
+        ]
+    },
+    {
+        "title": "2026 Dev Group",
+        "category": "initiative",
+        "start": "2026",
+        "end": "ongoing",
+        "description": "An accountability group where participants set a yearly goal, post weekly check-ins through a Discord bot, and aim to show their game at a local or online showcase.",
+        "links": [
+            { "label": "Initiative page", "href": "devgroup2026.html" },
+            { "label": "Accountability bot source", "href": "https://github.com/josfeldmann/Discord-Accountability-Bot" }
+        ]
+    },
+    {
+        "title": "District Arcade 2025",
+        "category": "event",
+        "type": "showcase",
+        "start": "2025-10-25",
+        "image": "districtarcadeEnlarged.png",
+        "location": "MLK Library, Washington DC",
+        "description": "Around 30 local developers showed their games to the public.",
+        "links": [
+            { "label": "Event page", "href": "districtarcade2025.html" }
+        ]
+    },
+    {
+        "title": "District Jam VI",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2025-06-27",
+        "image": "DistrictJamMascot.png",
+        "description": "Our annual game jam. Theme: Red Eye.",
+        "links": [
+            { "label": "Itch.io jam page", "href": "https://itch.io/jam/district-jam-6" }
+        ]
+    },
+    {
+        "title": "Cherry Blossom Arcade 2025",
+        "category": "event",
+        "type": "showcase",
+        "start": "2025-05-25",
+        "image": "CherryBlossomArcade2025.png",
+        "location": "MLK Library, Washington DC",
+        "description": "The first Cherry Blossom Arcade, a new smaller spring showcase, with a play-four-games checklist raffle for Steam keys.",
+        "links": [
+            { "label": "Event page", "href": "cherryblossomarcade2025.html" }
+        ]
+    },
+    {
+        "title": "Global Game Jam 2025 @ GMU",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2025-01-24",
+        "location": "George Mason University",
+        "description": "IGDA DC hosted a Global Game Jam site at George Mason University.",
+        "links": [
+            { "label": "Jam site", "href": "https://globalgamejam.org/jam-sites/2025/igda-dc-george-mason-university" }
+        ]
+    },
+    {
+        "title": "District Arcade 2024",
+        "category": "event",
+        "type": "showcase",
+        "start": "2024-11-17",
+        "image": "districtarcadeEnlarged.png",
+        "location": "Brigadier General Charles E. McGee Library, Silver Spring MD",
+        "description": "15-20 local developers showcased their games.",
+        "links": [
+            { "label": "Event page", "href": "districtarcade2024.html" }
+        ]
+    },
+    {
+        "title": "District Jam V",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2024-08-23",
+        "image": "DistrictJamMascot.png",
+        "description": "Our annual game jam. Theme: Sizzle.",
+        "links": [
+            { "label": "Itch.io jam page", "href": "https://itch.io/jam/district-jam-5" }
+        ]
+    },
+    {
+        "title": "Global Game Jam 2024 @ GMU",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2024-01-26",
+        "location": "George Mason University",
+        "description": "IGDA DC hosted a Global Game Jam site at George Mason University.",
+        "links": [
+            { "label": "Jam site", "href": "https://globalgamejam.org/jam-sites/2024/igda-dc-george-mason-university" }
+        ]
+    },
+    {
+        "title": "Indie QA Crew",
+        "category": "initiative",
+        "start": "2024",
+        "end": "2025",
+        "image": "IndieQaCrew.jpg",
+        "description": "A volunteer QA program that connected indie developers in our group who needed game testing with aspiring QA testers, managed through our Discord. Developers received free feedback in exchange for crediting the testers in their games.",
+        "links": [
+            { "label": "Initiative page", "href": "indieqacrew.html" }
+        ]
+    },
+    {
+        "title": "District Arcade 2023",
+        "category": "event",
+        "type": "showcase",
+        "start": "2023-10-07",
+        "image": "districtarcadeEnlarged.png",
+        "description": "Our yearly showcase of games made by local developers.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/295326258/" }
+        ]
+    },
+    {
+        "title": "District Jam IV",
+        "category": "event",
+        "type": "game-jam",
+        "start": "2023-06-23",
+        "image": "DistrictJamMascot.png",
+        "description": "Our annual game jam. Theme: Formation.",
+        "links": [
+            { "label": "Itch.io jam page", "href": "https://itch.io/jam/district-june-jam-4" }
+        ]
+    },
+    {
+        "title": "District Arcade 2020",
+        "category": "event",
+        "type": "showcase",
+        "start": "2020-09-26",
+        "image": "districtarcadeEnlarged.png",
+        "location": "Online",
+        "description": "Held online due to COVID-19.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/272451068/" }
+        ]
+    },
+    {
+        "title": "District Arcade 2019",
+        "category": "event",
+        "type": "showcase",
+        "start": "2019-09-28",
+        "image": "districtarcadeEnlarged.png",
+        "description": "Our yearly showcase of games made by local developers.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/264004505/" }
+        ]
+    },
+    {
+        "title": "District Arcade 2018",
+        "category": "event",
+        "type": "showcase",
+        "start": "2018-09-29",
+        "image": "districtarcadeEnlarged.png",
+        "description": "Our yearly showcase of games made by local developers.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/254413171/" }
+        ]
+    },
+    {
+        "title": "District Arcade 2017",
+        "category": "event",
+        "type": "showcase",
+        "start": "2017-09-16",
+        "image": "districtarcadeEnlarged.png",
+        "description": "Our yearly showcase of games made by local developers.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/242364907/" }
+        ]
+    },
+    {
+        "title": "District Arcade 2016",
+        "category": "event",
+        "type": "showcase",
+        "start": "2016-08-27",
+        "image": "districtarcadeEnlarged.png",
+        "description": "The first District Arcade.",
+        "links": [
+            { "label": "Meetup", "href": "https://www.meetup.com/igda-dc/events/232414504/" }
+        ]
+    }
+]
