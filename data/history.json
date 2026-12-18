@@ -8,7 +8,7 @@
         "location": "MLK Library, Washington DC",
         "description": "Our yearly showcase of games from Maryland, Virginia, and Washington, D.C., held in partnership with the D.C. Public Library, with 30+ local developers.",
         "links": [
-            { "label": "Event page", "href": "districtarcade.html" }
+            { "label": "Event page", "href": "district-arcade.html" }
         ]
     },
     {
@@ -43,7 +43,7 @@
         "location": "MLK Library, Washington DC",
         "description": "Our spring indie showcase, a smaller version of District Arcade.",
         "links": [
-            { "label": "Event page", "href": "cherryblossomarcade.html" }
+            { "label": "Event page", "href": "cherry-blossom-arcade.html" }
         ]
     },
     {
@@ -80,7 +80,7 @@
         "location": "MLK Library, Washington DC",
         "description": "Around 30 local developers showed their games to the public.",
         "links": [
-            { "label": "Event page", "href": "districtarcade2025.html" }
+            { "label": "Event page", "href": "district-arcade-2025.html" }
         ]
     },
     {
@@ -103,7 +103,7 @@
         "location": "MLK Library, Washington DC",
         "description": "The first Cherry Blossom Arcade, a new smaller spring showcase, with a play-four-games checklist raffle for Steam keys.",
         "links": [
-            { "label": "Event page", "href": "cherryblossomarcade2025.html" }
+            { "label": "Event page", "href": "cherry-blossom-arcade-2025.html" }
         ]
     },
     {
@@ -127,7 +127,7 @@
         "location": "Brigadier General Charles E. McGee Library, Silver Spring MD",
         "description": "15-20 local developers showcased their games.",
         "links": [
-            { "label": "Event page", "href": "districtarcade2024.html" }
+            { "label": "Event page", "href": "district-arcade-2024.html" }
         ]
     },
     {

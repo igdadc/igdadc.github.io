@@ -3,67 +3,364 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>District Arcade 2024</title>
+    <title>District Arcade 2024 | 17 DMV Indie Games | IGDA DC</title>
+    <meta name="description" content="The 17 games shown at District Arcade 2024, IGDA DC's free showcase of games made in D.C., Maryland, and Virginia, held November 17 at the McGee Library.">
+    <link rel="canonical" href="https://www.igdadc.org/district-arcade-2024">
     <link rel="icon" href="images/LogoIconBanner.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/site.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IGDA DC">
+    <meta property="og:title" content="District Arcade 2024: 17 Games Made in the DMV">
+    <meta property="og:description" content="The lineup from IGDA DC's 2024 showcase of local indie games at the McGee Library.">
+    <meta property="og:url" content="https://www.igdadc.org/district-arcade-2024">
+    <meta property="og:image" content="https://www.igdadc.org/images/districtarcadeEnlarged.png">
+    <meta property="og:image:alt" content="District Arcade logo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IGDA_DC">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Event",
+            "name": "District Arcade 2024",
+            "description": "A free, family-friendly showcase of games and game makers from Washington, D.C., Maryland, and Virginia.",
+            "startDate": "2024-11-17T13:00:00-05:00",
+            "endDate": "2024-11-17T17:00:00-05:00",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "isAccessibleForFree": true,
+            "url": "https://www.igdadc.org/district-arcade-2024",
+            "image": "https://www.igdadc.org/images/districtarcadeEnlarged.png",
+            "location": {
+                "@type": "Place",
+                "name": "Brigadier General Charles E. McGee Library",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "900 Wayne Ave",
+                    "addressLocality": "Silver Spring",
+                    "addressRegion": "MD",
+                    "postalCode": "20910",
+                    "addressCountry": "US"
+                }
+            },
+            "organizer": {
+                "@type": "Organization",
+                "name": "IGDA DC",
+                "url": "https://www.igdadc.org/"
+            }
+        }
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7K6M8ZX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
 </head>
-<body id="page-top">
-<div class="page">
-    <div id="site-navbar"></div>
+<body>
+<header class="header">
+    <div class="row">
+
+        <div class="col-3 logo-container">
+            <a class="logo-link" href="/">
+                <img class="logo" src="images/igdadc-logo.svg"
+                     alt="IGDA DC logo">
+            </a>
+        </div>
+
+        <nav class="nav col-9" aria-label="Main">
+            <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                    aria-label="Open menu">
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+            </button>
+
+            <ul class="main-menu" id="main-menu">
+                <li class="nav-item"><a class="nav-link" href="dmv-games">DMV Indies</a></li>
+                <li class="nav-item"><a class="nav-link" href="groups">Local Groups</a></li>
+                <li class="nav-item"><a class="nav-link active" href="district-arcade">District Arcade</a></li>
+                <li class="nav-item"><a class="nav-link" href="history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                        target="_blank" rel="noopener noreferrer">Events</a></li>
+                <li class="nav-item">
+                    <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                       target="_blank" rel="noopener noreferrer">
+                        Join Our Discord
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<!-- Uses the district-arcade id so the District Arcade page styles apply. -->
+<div id="district-arcade" class="page">
 
     <main class="page-content">
-        <h2 class="display-4">District Arcade 2024</h2>
+        <!-- Hero -->
+        <section class="description">
+            <div class="page-container row">
+                <div class="col-lg-5 col-md-12 col-sm-12">
+                    <p class="eyebrow">IGDA DC · <a href="history">Past showcases</a></p>
+                    <h1>District Arcade 2024</h1>
 
-        <img class="banner" src="images/districtarcadeEnlarged.png" alt="">
-        <p>District Arcade returns on <b>November 17th 2024 1:00-5:00 PM</b> at the Brigadier General Charles E. McGee Library in Downtown Silver Spring. Here is the <a href="https://www.meetup.com/igda-dc/events/302830258">Meetup page</a> for the event. If you plan on coming please join the Meetup event so we can estimate attendance.</p>
-        <p>What is District Arcade, you ask? It’s a free celebration of games and game makers from the DC and DMV area. Play locally-crafted indie games and chat with the devs in this fun, family-friendly in person event. There will be 15-20 local developers showcasing games of different genres and levels of completion.</p>
+                    <p>On November 17, 2024, 17 games from local developers filled two meeting rooms at the McGee Library in Silver Spring for an afternoon of free, family-friendly play. Studios, students, and solo developers brought everything from early prototypes to Steam releases, and visitors played them with the people who made them.</p>
 
-        <h2>Event Information</h2>
-        <ul>
-            <li>Location: Meeting Room 1 & 2 - Brigadier General Charles E. McGee Library in Downtown Silver Spring</li>
-            <li>Address: 900 Wayne Ave, Silver Spring, MD 20910</li>
-            <li>Date and Time: November 17th 2024 1:00-5:00 PM</li>
-            <li>Meetup Page <a href="https://www.meetup.com/igda-dc/events/302830258">https://www.meetup.com/igda-dc/events/302830258</a></li>
+                    <ul class="quick-facts">
+                        <li><strong>McGee Library</strong> Downtown Silver Spring</li>
+                        <li><strong>17 games</strong> All made in the DMV</li>
+                        <li><strong>Free</strong> All ages</li>
+                    </ul>
+
+                    <p class="buttons">
+                        <a class="button-link" href="district-arcade">See this year's District Arcade</a>
+                        <a class="button-outline" href="#photos">See the photos</a>
+                    </p>
+                </div>
+
+                <div class="col-lg-7 col-md-12 col-sm-12">
+                    <div class="image-container">
+                        <img src="images/districtarcadeEnlarged.png" alt="District Arcade logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games -->
+        <section class="district-arcade-games" id="lineup">
+            <div class="page-container">
+
+                <div class="lineup-header">
+                    <div>
+                        <p class="eyebrow">The 2024 lineup</p>
+                        <h2>17 games, all made in the DMV</h2>
+                    </div>
+
+                    <!-- Shown by js/district-arcade-lineup.js. Without JavaScript, every game simply shows. -->
+                    <div class="lineup-search" hidden>
+                        <label for="lineup-search-input" class="visually-hidden">Search games or developers</label>
+                        <input id="lineup-search-input" type="search" placeholder="Search games or developers" autocomplete="off">
+                    </div>
+                </div>
+                <p class="lineup-count" aria-live="polite" hidden>Showing <span data-lineup-shown>17</span> of <span data-lineup-total>17</span> games</p>
+
+                <!-- games:start -->
+        <ul class="game-grid">
+            <li class="game-card" id="aurora-nova">
+                <a href="https://store.steampowered.com/app/2582460/Aurora_Nova/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=aurora-nova" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582460/header.jpg" alt="Aurora Nova key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Aurora Nova</h3>
+                        <p class="game-dev">Ex Astra Studios</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card no-link" id="bake-until-done">
+                <div class="game-card-inner">
+                    <div class="game-card-placeholder" aria-hidden="true"><span>Bake Until Done</span></div>
+                    <div class="game-card-body">
+                        <h3>Bake Until Done</h3>
+                        <p class="game-dev">Space Cadet Interactive</p>
+                    </div>
+                </div>
+            </li>
+            <li class="game-card" id="bluma">
+                <a href="https://store.steampowered.com/app/3032520/BLUMA/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=bluma" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032520/header.jpg" alt="BLUMA key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>BLUMA</h3>
+                        <p class="game-dev">Potaco Studio</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="clean-corps">
+                <a href="https://store.steampowered.com/app/2828410/Clean_Corps/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=clean-corps" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828410/header.jpg" alt="Clean Corps key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Clean Corps</h3>
+                        <p class="game-dev">Alex James</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="crab-crawl">
+                <a href="https://store.steampowered.com/app/3254550/Crab_Crawl/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=crab-crawl" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254550/header.jpg" alt="Crab Crawl key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Crab Crawl</h3>
+                        <p class="game-dev">Patient Rock LLC</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="donut-fryer">
+                <a href="https://talentless-kun.itch.io/donut-fryer?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=donut-fryer" target="_blank" rel="noopener">
+                    <img src="https://img.itch.zone/aW1nLzE3NjI1NDI2LnBuZw==/original/QfvS3e.png" alt="Donut Fryer key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Donut Fryer</h3>
+                        <p class="game-dev">Sheep and Tiger Co</p>
+                        <p class="game-status">itch.io →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="epoch-warriors">
+                <a href="https://freakflaggames.itch.io/epoch-warriors?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=epoch-warriors" target="_blank" rel="noopener">
+                    <img src="https://img.itch.zone/aW1nLzE2ODYyOTIwLnBuZw==/original/8rGDt9.png" alt="Epoch Warriors key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Epoch Warriors</h3>
+                        <p class="game-dev">Freak Flag Games</p>
+                        <p class="game-status">itch.io →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="even-goblins-fall-in-love">
+                <a href="https://skyboygames.com/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=even-goblins-fall-in-love" target="_blank" rel="noopener">
+                    <div class="game-card-placeholder" aria-hidden="true"><span>Even Goblins Fall in Love</span></div>
+                    <div class="game-card-body">
+                        <h3>Even Goblins Fall in Love</h3>
+                        <p class="game-dev">Skyboy Games</p>
+                        <p class="game-status">Website →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="fruit-punch">
+                <a href="https://gadig.itch.io/fruit-punch?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=fruit-punch" target="_blank" rel="noopener">
+                    <img src="https://img.itch.zone/aW1nLzE3MjQzOTkwLnBuZw==/original/OUkKWu.png" alt="Fruit Punch key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Fruit Punch</h3>
+                        <p class="game-dev">GMU GADIG</p>
+                        <p class="game-status">itch.io →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="hook-line-and-sniper">
+                <a href="https://store.steampowered.com/app/3143190/Hook_Line_and_Sniper/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=hook-line-and-sniper" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143190/header.jpg" alt="Hook Line and Sniper key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Hook Line and Sniper</h3>
+                        <p class="game-dev">ItellaItella</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="nekomancer-of-nowhere">
+                <a href="https://store.steampowered.com/app/3180290/Nekomancer_of_Nowhere/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=nekomancer-of-nowhere" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180290/e1275b5e1f84484fe2db3563bdec3123f367a046/header.jpg" alt="Nekomancer of Nowhere key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Nekomancer of Nowhere</h3>
+                        <p class="game-dev">Standing Cat</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="over-many-waters">
+                <a href="https://store.steampowered.com/app/2593640/Over_Many_Waters/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=over-many-waters" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593640/header.jpg" alt="Over Many Waters key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Over Many Waters</h3>
+                        <p class="game-dev">MultiMediaVerse LLC</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="penumbras">
+                <a href="https://www.farowlstudios.com/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=penumbras" target="_blank" rel="noopener">
+                    <div class="game-card-placeholder" aria-hidden="true"><span>Penumbras</span></div>
+                    <div class="game-card-body">
+                        <h3>Penumbras</h3>
+                        <p class="game-dev">Far Owl Studios</p>
+                        <p class="game-status">Website →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="rebellion-stryker">
+                <a href="https://jmanotg.itch.io/rebellion-stryker?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=rebellion-stryker" target="_blank" rel="noopener">
+                    <img src="https://img.itch.zone/aW1nLzE2NTA1NTg0LnBuZw==/original/TP%2FNWD.png" alt="Rebellion Stryker key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Rebellion Stryker</h3>
+                        <p class="game-dev">Sinistral Arts</p>
+                        <p class="game-status">itch.io →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="sunset-high">
+                <a href="https://store.steampowered.com/app/2997880/Sunset_High/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=sunset-high" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997880/header.jpg" alt="Sunset High key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Sunset High</h3>
+                        <p class="game-dev">Turnip Games</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="swayway">
+                <a href="https://apps.apple.com/us/app/swayway/id6464541681?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=swayway" target="_blank" rel="noopener">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/fa/83/6cfa8350-ab45-1e86-96e0-fb36e4949bb6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1200x630wa.jpg" alt="Swayway key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>Swayway</h3>
+                        <p class="game-dev">Swayday</p>
+                        <p class="game-status">Website →</p>
+                    </div>
+                </a>
+            </li>
+            <li class="game-card" id="the-sand-knight">
+                <a href="https://store.steampowered.com/app/1998350/The_Sand_Knight/?utm_source=igdadc&amp;utm_medium=referral&amp;utm_campaign=district-arcade-2024&amp;utm_content=the-sand-knight" target="_blank" rel="noopener">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998350/header.jpg" alt="The Sand Knight key art" width="460" height="215" loading="lazy" decoding="async">
+                    <div class="game-card-body">
+                        <h3>The Sand Knight</h3>
+                        <p class="game-dev">LAN Line Games</p>
+                        <p class="game-status">Steam →</p>
+                    </div>
+                </a>
+            </li>
         </ul>
+        <!-- games:end -->
 
-        <h2>Links</h2>
-        <ul>
-            <li>IGDA DC Discord Server: <a href="https://discord.gg/2MWSqqU">https://discord.gg/2MWSqqU</a></li>
-            <li>IGDA DC on Twitter: <a href="https://twitter.com/IGDA_DC">https://twitter.com/IGDA_DC</a></li>
-            <li>IGDA DC on Facebook: <a href="https://www.facebook.com/groups/igda.dc/">https://www.facebook.com/groups/igda.dc/</a></li>
-        </ul>
+                <p class="lineup-empty" hidden>No games match that search.</p>
+                <p class="lineup-more" hidden>
+                    <button type="button" class="button-outline" data-lineup-toggle>Show all 17 games</button>
+                </p>
 
-        <h2>Games</h2>
+            </div>
+        </section>
 
-        <p>The following games will be shown at District Arcade 2024:</p>
+        <!-- Photos: js/gallery.js fills this from the folder. -->
+        <section class="photos" id="photos">
+            <div class="page-container">
+                <p class="eyebrow">Photos</p>
+                <h2>District Arcade 2024 in pictures</h2>
+                <div class="photo-gallery" data-folder="images/DA2024PHOTOS"></div>
+            </div>
+        </section>
 
-        <ul>
-            <li><a href="https://store.steampowered.com/app/2582460/Aurora_Nova/" target="_blank" rel="noopener noreferrer">Aurora Nova</a> by Ex Astra Studios</li>
-            <li><a href="https://store.steampowered.com/app/3143190/Hook_Line_and_Sniper/" target="_blank" rel="noopener noreferrer">Hook Line and Sniper</a> by ItellaItella</li>
-            <li><a href="https://store.steampowered.com/app/3180290/Nekomancer_of_Nowhere/" target="_blank" rel="noopener noreferrer">Nekomancer of Nowhere</a> by Standing Cat</li>
-            <li><a href="https://freakflaggames.itch.io/epoch-warriors" target="_blank" rel="noopener noreferrer">Epoch Warriors</a> by FREAK FLAG GAMES</li>
-            <li><a href="https://jmanotg.itch.io/rebellion-stryker" target="_blank" rel="noopener noreferrer">Rebellion Stryker</a> by Sinistral Arts</li>
-            <li><a href="https://talentless-kun.itch.io/donut-fryer" target="_blank" rel="noopener noreferrer">Donut Fryer</a> by Sheep and Tiger co</li>
-            <li><a href="https://apps.apple.com/us/app/swayway/id6464541681" target="_blank" rel="noopener noreferrer">Swayway</a> by Swayday</li>
-            <li><a href="https://www.farowlstudios.com/" target="_blank" rel="noopener noreferrer">Penumbras</a> by Far Owl Studios</li>
-            <li><a href="https://gadig.itch.io/fruit-punch" target="_blank" rel="noopener noreferrer">Fruit Punch</a> by GMU GADIG</li>
-            <li><a href="https://skyboygames.com/" target="_blank" rel="noopener noreferrer">Even Goblins Fall in Love</a> by Skyboy Games</li>
-            <li>Bake Until Done by Space Cadet Interactive</li>
-            <li><a href="https://store.steampowered.com/app/2828410/Clean_Corps/" target="_blank" rel="noopener noreferrer">Clean Corps</a> by Alex James</li>
-            <li><a href="https://store.steampowered.com/app/1998350/The_Sand_Knight/" target="_blank" rel="noopener noreferrer">The Sand Knight</a> by LAN Line Games</li>
-            <li><a href="https://store.steampowered.com/app/2593640/Over_Many_Waters/" target="_blank" rel="noopener noreferrer">Over Many Waters</a> by MultiMediaVerse LLC</li>
-            <li><a href="https://store.steampowered.com/app/3254550/Crab_Crawl/" target="_blank" rel="noopener noreferrer">Crab Crawl</a> by Patient Rock LLC</li>
-            <li><a href="https://store.steampowered.com/app/3032520/BLUMA/" target="_blank" rel="noopener noreferrer">BLUMA</a> by Potaco Games</li>
-            <li><a href="https://store.steampowered.com/app/2997880/Sunset_High/" target="_blank" rel="noopener noreferrer">Sunset High</a> by Turnip Games</li>
-        </ul>
-
-        <div class="photo-gallery" data-folder="images/DA2024PHOTOS"></div>
+        <!-- Details -->
+        <section class="details">
+            <div class="page-container">
+                <p class="eyebrow">Event details</p>
+                <h2>Brigadier General Charles E. McGee Library</h2>
+                <dl class="event-facts">
+                    <div><dt>Date</dt><dd><time datetime="2024-11-17T13:00-05:00">Sunday, November 17, 2024, 1:00–5:00 PM</time></dd></div>
+                    <div><dt>Location</dt><dd>Meeting Rooms 1 &amp; 2, Brigadier General Charles E. McGee Library</dd></div>
+                    <div><dt>Address</dt><dd>900 Wayne Ave, Silver Spring, MD 20910</dd></div>
+                    <div><dt>Meetup</dt><dd><a href="https://www.meetup.com/igda-dc/events/302830258/" target="_blank" rel="noopener">Event page</a></dd></div>
+                </dl>
+            </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>
 </div>
+
+<script src="js/mobile-menu.js"></script>
 <script src="js/layout.js"></script>
+<script src="js/district-arcade-lineup.js" defer></script>
 <script src="js/gallery.js"></script>
 </body>
 </html>

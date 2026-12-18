@@ -534,15 +534,17 @@ header .navbar-toggler {
 }
 #district-arcade .button-outline, #cherry-blossom-arcade .button-outline {
   display: inline-block;
-  padding: 10px 20px;
   border: 2px solid currentColor;
-  border-radius: 5px;
   background: transparent;
   color: #16213a;
   font: inherit;
-  font-weight: 600;
   text-decoration: none;
-  cursor: pointer;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-weight: bold;
+  margin: 5px;
+  padding: 10px;
+  transition: 0.25s all;
 }
 #district-arcade .button-outline:hover, #district-arcade .button-outline:focus-visible, #cherry-blossom-arcade .button-outline:hover, #cherry-blossom-arcade .button-outline:focus-visible {
   background: #16213a;
@@ -1011,14 +1013,17 @@ header .navbar-toggler {
 }
 #dmv-indies .button-outline {
   display: inline-block;
-  padding: 10px 20px;
   border: 2px solid currentColor;
-  border-radius: 8px;
   background: transparent;
   color: #16213a;
   font: inherit;
-  font-weight: 600;
   text-decoration: none;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-weight: bold;
+  margin: 5px;
+  padding: 10px;
+  transition: 0.25s all;
 }
 #dmv-indies .button-outline:hover, #dmv-indies .button-outline:focus-visible {
   background: #16213a;
@@ -1215,6 +1220,18 @@ header .navbar-toggler {
   font-size: 1.1rem;
   margin: 0 0 0.25rem;
 }
+#dmv-indies .game-card-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 460/215;
+  padding: 1rem;
+  background: #16213a;
+  color: white;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-align: center;
+}
 #dmv-indies .game-card-body {
   display: flex;
   flex-direction: column;
@@ -1243,6 +1260,7 @@ header .navbar-toggler {
   padding-top: 0.75rem;
 }
 #dmv-indies .game-status,
+#dmv-indies .game-platform,
 #dmv-indies .game-badge {
   display: inline-block;
   padding: 3px 10px;
@@ -1267,6 +1285,10 @@ header .navbar-toggler {
 #dmv-indies .game-status.status-in-development {
   background: #ece8e1;
   color: #4a4a4a;
+}
+#dmv-indies .game-platform {
+  border: 1px solid #d6d9e0;
+  color: #5a5a5a;
 }
 #dmv-indies .game-badge {
   background: #d72027;
@@ -1294,15 +1316,17 @@ header .navbar-toggler {
 }
 #groups .button-outline {
   display: inline-block;
-  padding: 10px 20px;
   border: 2px solid currentColor;
-  border-radius: 8px;
   background: transparent;
   color: #16213a;
   font: inherit;
-  font-weight: 600;
   text-decoration: none;
-  cursor: pointer;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-weight: bold;
+  margin: 5px;
+  padding: 10px;
+  transition: 0.25s all;
 }
 #groups .button-outline:hover, #groups .button-outline:focus-visible {
   background: #16213a;
@@ -1813,7 +1837,6 @@ header .navbar-toggler {
   gap: 1.5rem;
   margin: 1rem 0 4rem;
   padding: 2.5rem;
-  border-radius: 14px;
   background: #16213a;
   color: #c9cfdc;
 }
@@ -1824,6 +1847,7 @@ header .navbar-toggler {
   color: #fff;
 }
 #history .history-cta p {
+  color: #c9cfdc;
   margin: 0;
   max-width: 40rem;
 }
