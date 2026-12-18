@@ -1,0 +1,38 @@
+@use '../modules/mixins' as *;
+@use '../modules/variables' as *;
+
+.nav {
+  .main-menu {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 10px 0 0 0;
+    width: 100%;
+
+    .nav-item {
+
+      .nav-link {
+        color: $igda-blue;
+        font-size: 18px;
+
+        &:hover {
+          color: $igda-red;
+        }
+
+        &.active {
+          color: $igda-red;
+        }
+
+        &.discord-link {
+          background: $igda-red;
+          border-radius: 5px;
+          color: white;
+        }
+      }
+    }
+  }
+
+  .navbar-toggler {
+    display: none;
+  }
+}

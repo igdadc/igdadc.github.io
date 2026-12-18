@@ -1,0 +1,152 @@
+@use '../modules/variables' as *;
+@use '../modules/mixins' as *;
+
+
+// Mobile menu for the site header. Pairs with js/mobile-menu.js.
+// Load once from your main SCSS file, after your header styles:  @use 'modules/mobile-menu';
+//
+// Only kicks in below $menu-breakpoint, and only after the script adds .menu-ready,
+// so your desktop header is untouched and the menu still works without JavaScript.
+
+$menu-breakpoint: 991.98px !default;   // Bootstrap "lg". Must match DESKTOP in js/mobile-menu.js.
+$menu-line: #e2ddd5 !default;
+
+// The menu panel hangs from the bottom of the header, so the header has to be positioned.
+// :where() gives this zero specificity: if your header is already sticky or fixed, yours wins.
+:where(header) {
+  position: relative;
+}
+
+header {
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px 0;
+
+  >.row {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .logo-container {
+    .logo {
+      height: 60px;
+      max-height: 100%;
+      max-width: 100%;
+    }
+  }
+
+  // The button is only shown on small screens.
+  .navbar-toggler {
+    display: none;
+  }
+
+  @media (max-width: $menu-breakpoint) {
+    &.menu-ready {
+
+      .nav {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+      }
+
+      // ---------- the button: three bars that turn into an X ----------
+      .navbar-toggler {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 48px;
+        height: 48px;
+        padding: 12px;
+        border: 2px solid $igda-blue;
+        border-radius: 8px;
+        background: white;
+        cursor: pointer;
+
+        &:focus-visible {
+          outline: 3px solid $igda-red;
+          outline-offset: 2px;
+        }
+      }
+
+      // Hide Bootstrap's icon if it's still in the markup; the bars replace it.
+      .navbar-toggler-icon {
+        display: none;
+      }
+
+      .toggler-bar {
+        display: block;
+        width: 100%;
+        height: 3px;
+        border-radius: 2px;
+        background: $igda-blue;
+        transition: transform .2s ease, opacity .2s ease;
+      }
+
+      &.menu-open .toggler-bar {
+        &:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        &:nth-child(2) { opacity: 0; }
+        &:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+      }
+
+      // ---------- the menu: a full-width panel under the header ----------
+      .main-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        flex-direction: column;
+        margin: 0;
+        padding: .5rem 1rem 1rem;
+        list-style: none;
+        background: white;
+        border-top: 1px solid $menu-line;
+        border-bottom: 5px solid $igda-red;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, .12);
+
+        .nav-item {
+          width: 100%;
+          border-bottom: 1px solid $menu-line;
+
+          &:last-child {
+            border-bottom: 0;
+          }
+        }
+
+        .nav-link {
+          display: block;
+          min-height: 48px;   // comfortable touch target
+          padding: 12px 4px;
+          color: $igda-blue;
+          font-size: 1.1rem;
+          font-weight: 600;
+          text-decoration: none;
+
+          &.active {
+            color: $igda-red;
+          }
+        }
+
+        // The Discord link becomes a full-width button at the bottom.
+        .discord-link {
+          margin-top: .75rem;
+          border-radius: 8px;
+          background: $igda-red;
+          color: white;
+          text-align: center;
+        }
+      }
+
+      &.menu-open .main-menu {
+        display: flex;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .toggler-bar {
+      transition: none;
+    }
+  }
+}

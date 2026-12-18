@@ -1,0 +1,312 @@
+@use '../modules/mixins' as *;
+@use '../modules/variables' as *;
+
+// Page colors that aren't in variables yet. Same values as the District Arcade page;
+// move them to modules/_variables.scss once a third page needs them.
+$grp-off-white: #f7f5f2;
+$grp-line: #e2ddd5;
+$grp-muted: #5a5a5a;
+$grp-red-text: #b3181f;   // darker red that passes contrast for small text on white
+$grp-tag: #e6e9f0;
+$grp-radius: 14px;
+
+#groups {
+
+  // Small red label above headings.
+  .eyebrow {
+    margin: 0 0 .75rem;
+    font-size: .875rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: $grp-red-text;
+  }
+
+
+  .button-outline {
+    display: inline-block;
+    border: 2px solid currentColor;
+    background: transparent;
+    color: $igda-blue;
+    font: inherit;
+    text-decoration: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-weight: bold;
+    margin: 5px;
+    padding: 10px;
+    transition: .25s all;
+
+    &:hover,
+    &:focus-visible {
+      background: $igda-blue;
+      border-color: $igda-blue;
+      color: white;
+    }
+  }
+
+  .page-content {
+    > section {
+      margin: 0;
+      padding: 80px 10px;
+
+      h2 {
+        margin: 0 0 1rem;
+        font-size: 2.5rem;
+        line-height: 1.1;
+        color: $igda-blue;
+      }
+
+      // ---------- intro ----------
+      &.main {
+        background: $grp-off-white;
+        padding: 80px 10px 60px;
+
+        h1 {
+          margin: 0 0 1.25rem;
+          font-size: clamp(2.25rem, 5vw, 3.75rem);
+          line-height: 1.05;
+          letter-spacing: -.02em;
+          color: $igda-blue;
+        }
+
+        .lead {
+          font-size: 1.25rem;
+          font-weight: 600;
+        }
+      }
+
+      // ---------- groups ----------
+      &.groups {
+        padding: 60px 10px 80px;
+      }
+
+      // ---------- closing call to action ----------
+      &.groups-cta {
+        background: $igda-blue;
+        border-top: 5px solid $igda-red;
+        color: #c9cfdc;
+        padding: 60px 10px;
+
+        .page-container {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: 1.5rem;
+        }
+
+        .eyebrow {
+          color: #ff8a8f;
+        }
+
+        h2 {
+          font-size: 2rem;
+          color: white;
+          margin-bottom: .5rem;
+        }
+
+        p {
+          margin: 0;
+        }
+      }
+    }
+  }
+
+  // ---------- filters ----------
+
+  .groups-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .groups-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+    &[hidden] {
+      display: none;
+    }
+
+    button {
+      min-height: 44px;   // comfortable touch target
+      padding: .5rem 1rem;
+      border: 1px solid $grp-line;
+      border-radius: 99px;
+      background: white;
+      color: $igda-blue;
+      font: inherit;
+      font-size: .9375rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+
+      &:hover {
+        border-color: $igda-blue;
+      }
+
+      &:focus-visible {
+        outline: 3px solid $igda-red;
+        outline-offset: 2px;
+      }
+
+      &[aria-pressed="true"] {
+        background: $igda-blue;
+        border-color: $igda-blue;
+        color: white;
+      }
+    }
+  }
+
+  .groups-count {
+    margin: 0;
+    font-size: .9375rem;
+    color: $grp-muted;
+  }
+
+  // ---------- cards ----------
+
+  .groups-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr));
+    gap: 1.25rem;
+  }
+
+  // Cards with a navy rule on top; college clubs get a red one.
+  .group-card {
+    display: flex;
+    gap: 1.375rem;
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid $grp-line;
+    border-top: 4px solid $igda-blue;
+    border-radius: $grp-radius;
+
+    &[hidden] {
+      display: none;
+    }
+
+    &[data-tags~="college"] {
+      border-top-color: $igda-red;
+    }
+
+    > img {
+      flex: 0 0 96px;
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: $grp-off-white;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.375rem;
+      line-height: 1.25;
+      color: $igda-blue;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    @media (max-width: 480px) {
+      flex-direction: column;
+    }
+  }
+
+  .group-body {
+    display: flex;
+    flex-direction: column;
+    gap: .375rem;
+    min-width: 0;
+  }
+
+  .group-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .375rem;
+  }
+
+  .tag {
+    padding: .1875rem .625rem;
+    border-radius: 99px;
+    background: $grp-tag;
+    color: $igda-blue;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  .tag-accent {
+    background: #fde2e3;
+    color: #a3161c;
+  }
+
+  .group-meta {
+    font-size: .9375rem;
+    color: $grp-muted;
+  }
+
+  .group-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .625rem;
+    padding-top: .375rem;
+
+    a {
+      padding: .375rem .875rem;
+      border: 1px solid $igda-blue;
+      border-radius: 99px;
+      color: $igda-blue;
+      font-size: .875rem;
+      font-weight: 600;
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        background: $igda-blue;
+        color: white;
+      }
+    }
+  }
+
+  .groups-empty,
+  .groups-note {
+    margin-top: 1.5rem;
+    font-size: .9375rem;
+    color: $grp-muted;
+  }
+
+  .groups-cta-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+
+    .button-outline {
+      color: white;
+
+      &:hover,
+      &:focus-visible {
+        background: white;
+        border-color: white;
+        color: $igda-blue;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .groups-filters button {
+      transition: none;
+    }
+  }
+}
