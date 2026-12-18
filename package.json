@@ -1,0 +1,22 @@
+{
+  "name": "igdadc-site",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run watch:css",
+    "build": "npm run build:css:prod",
+    "serve": "serve .",
+    "build:css": "npx sass scss:css",
+    "build:css:prod": "npx sass scss:css --style=compressed --no-source-map",
+    "build:games": "node utils/build-arcade/tools/build-games.mjs",
+    "build:all": "node utils/build-arcade/tools/build-arcade.mjs",
+    "build:district": "node utils/build-arcade/tools/build-arcade.mjs district-arcade",
+    "build:cherry": "node utils/build-arcade/tools/build-arcade.mjs cherry-blossom",
+    "watch:css": "npx sass --watch scss:css --verbose"
+  },
+  "devDependencies": {
+    "copyfiles": "^2.4.1",
+    "normalize.css": "^8.0.1",
+    "sass": "^1.93.3",
+    "serve": "^14.2.8"
+  }
+}
