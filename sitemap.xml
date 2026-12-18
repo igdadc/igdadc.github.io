@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- One <url> per page. Leave out redirect pages (the old URLs). After adding a page, resubmit in Search Console. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.igdadc.org/</loc></url>
+  <url><loc>https://www.igdadc.org/dmv-games</loc></url>
+  <url><loc>https://www.igdadc.org/groups</loc></url>
+  <url><loc>https://www.igdadc.org/history</loc></url>
+  <url><loc>https://www.igdadc.org/district-arcade</loc></url>
+  <url><loc>https://www.igdadc.org/district-arcade-2025</loc></url>
+  <url><loc>https://www.igdadc.org/district-arcade-2024</loc></url>
+  <url><loc>https://www.igdadc.org/cherry-blossom-arcade</loc></url>
+  <url><loc>https://www.igdadc.org/cherry-blossom-arcade-2025</loc></url>
+</urlset>
