@@ -185,15 +185,21 @@ header .navbar-toggler {
 #site-footer {
   background-color: #141414;
   color: white;
-  padding: 40px 0 0 0;
+  padding: 40px 10px 0 10px;
+}
+@media (max-width: 991px) {
+  #site-footer {
+    padding-top: 10px;
+  }
 }
 #site-footer .top {
-  padding: 20px 0;
+  padding: 20px;
   overflow: hidden;
 }
-#site-footer .top .left, #site-footer .top .right {
-  float: left;
-  width: 50%;
+@media (max-width: 991px) {
+  #site-footer .top .left {
+    text-align: center;
+  }
 }
 #site-footer .top .left .logo-container {
   padding: 0;
@@ -201,17 +207,39 @@ header .navbar-toggler {
 }
 #site-footer .top .left .logo-container img {
   width: 100px;
+  display: inline-block;
+}
+#site-footer .top .left .links {
+  padding: 10px;
 }
 #site-footer .top .left .links ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
 }
+#site-footer .top .left .links ul li {
+  margin: 0 0 10px 0;
+}
 #site-footer .top .left .links ul li a {
   color: #646464;
 }
 #site-footer .top .left .links a {
   color: white;
+}
+@media (max-width: 991px) {
+  #site-footer .top .right {
+    text-align: center;
+  }
+}
+#site-footer .top .right .social-links {
+  display: inline-block;
+  margin: 130px auto 1.5rem;
+  width: fit-content;
+}
+@media (max-width: 991px) {
+  #site-footer .top .right .social-links {
+    margin: 0;
+  }
 }
 #site-footer .bottom {
   padding: 10px 0;
