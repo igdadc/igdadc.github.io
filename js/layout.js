@@ -111,13 +111,13 @@
         return `
         <footer id="site-footer">
             <div class="content">
-                <div class="top">
-                    <div class="left">
+                <div class="top row">
+                    <div class="left col-lg-6 col-md-12 col-sm-12">
                         <div class="logo-container">
                             <img class="logo"src="images/LogoIconBanner.png" alt="IGDA DC logo">
                         </div>
                         <div class="links-container row">
-                            <div class="links col-4">
+                            <div class="links col-lg-4 col-md-12 col-sm-12">
                                 <h3>Links</h3>
                                 <ul>
                                     <li><a href="DMV-indies.html">DMV Indies</a></li>
@@ -126,7 +126,7 @@
                                 </ul>
                             </div>    
                                 
-                            <div class="links col-4">
+                            <div class="links col-lg-4 col-md-12 col-sm-12">
                                 <h3>Events</h3>
                                 <ul>
                                     <li><a href="districtarcade.html">District Arcade</a></li>
@@ -134,7 +134,7 @@
                                 </ul>
                             </div>
                             
-                            <div class="links col-4">
+                            <div class="links col-lg-4 col-md-12 col-sm-12">
                                 <h3>Contact</h3>
                                 <ul>
                                     <li><a href="mailto:${CONTACT_EMAIL}">Contact Us</a></li>
@@ -143,7 +143,7 @@
                         </div>    
                     </div>
                                                     
-                    <div class="right">
+                    <div class="right col-lg-6 col-md-12 col-sm-12">
                         <div class="social-links">
                             ${SOCIAL_LINKS.map(socialButton).join("\n                ")}
                         </div>
