@@ -1,66 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>IGDA DC</title>
+    <title>IGDA DC | Game Developers in Washington, D.C.</title>
+    <meta name="description"
+          content="The D.C. chapter of the International Game Developers Association. Free monthly meetups, online dev talks, and District Arcade, the DMV's showcase of local games.">
+    <link rel="canonical" href="https://www.igdadc.org/">
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <meta name="theme-color" content="#d72027">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IGDA DC">
+    <meta property="og:title" content="IGDA DC: Make games in the DMV? You belong here.">
+    <meta property="og:description"
+          content="Free meetups, dev talks, and showcases for game developers across D.C., Maryland, and Virginia.">
+    <meta property="og:url" content="https://www.igdadc.org/">
+    <meta property="og:image" content="https://www.igdadc.org/images/LogoBanner.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="IGDA DC developers playtesting games at a meetup">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7K6M8ZX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+
     <link rel="icon" href="images/LogoIconBanner.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/site.css">
 </head>
-<body id="page-top">
-<div class="page">
-    <div id="site-navbar"></div>
 
-    <header class="masthead"></header>
+<body>
+<header class="header">
+    <div class="row">
 
+        <div class="col-3 logo-container">
+            <a class="logo-link" href="/">
+                <img class="logo" src="images/igdadc-logo.svg"
+                     alt="IGDA DC logo">
+            </a>
+        </div>
+
+        <nav class="nav col-9" aria-label="Main">
+            <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                    aria-label="Open menu">
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+            </button>
+
+            <ul class="main-menu" id="main-menu">
+                <li class="nav-item"><a class="nav-link" href="DMV-indies">DMV Indies</a></li>
+                <li class="nav-item"><a class="nav-link" href="groups">Local Groups</a></li>
+                <li class="nav-item"><a class="nav-link" href="districtarcade">District Arcade</a></li>
+                <li class="nav-item"><a class="nav-link" href="history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                        target="_blank" rel="noopener noreferrer">Events</a></li>
+                <li class="nav-item">
+                    <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                       target="_blank" rel="noopener noreferrer">
+                        Join Our Discord
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<div id="home" class="page">
     <main class="page-content">
-        <section>
-            <h2 class="display-4">IGDA DC</h2>
-            <p>IGDA DC is the Washington D.C Chapter of the International Game Developer's Association, the professional association for over 12,000 video game developers worldwide.</p>
-            <p>We hold monthly in person and online meetups and working sessions for professional development. We also host District Arcade, a yearly in person event where developers can demo their games to the public.</p>
-        </section>
+        <!-- Banner (swap the photo in the style attribute) -->
+        <div class="banner" id="banner" style="background-image: url('images/NewMeetupPhoto.jpg')">
+            <div class="banner-content page-container">
+                <div class="banner-text">
+                    <h1 class="banner-text-heading">
+                        <span>Make games in the DMV?</span> <br> You belong here
+                    </h1>
 
-        <section>
-            <div class="row align-items-center">
-                <div class="col-lg-8">
-                    <h2 class="display-4">Meetups and Events</h2>
-                    <p>We are always looking for online speakers. If you are interested in giving a talk please <a href="https://docs.google.com/forms/d/e/1FAIpQLSeYY3wC2L7PdPPjBuc_EuAqOJTAzRlf8hXD0I-3Z0iDW-1wEg/viewform?usp=sharing&ouid=109527937533318576298">fill out this form.</a></p>
-                    <p>We hold online and in person meetups at least twice a month. These meetings are open to anyone regardless of skill level, location, or IGDA membership. All event information can be found on our <a href="https://www.meetup.com/igda-dc/" target="_blank" rel="noopener noreferrer">Meetup</a> page, and all of our online events are hosted on our <a href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
-                </div>
-                <div class="col-lg-4">
-                    <img class="rounded-circle" src="images/NewMeetupPhoto.jpg" alt="An IGDA DC meetup">
+                    <p>IGDA DC is the Washington, D.C. chapter of the International Game Developers Association. We're a
+                        community of developers, artists, writers, composers, students, and the game-curious from across
+                        D.C., Maryland, and Virginia.</p>
+
+                    <p class="buttons">
+                        <a class="button-link" href="https://www.meetup.com/igda-dc/" target="_blank" rel="noopener">Join us on Meetup</a>
+                        <a class="button-link" href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">Hop into Discord</a>
+                    </p>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <section>
-            <h2 class="display-4">General Monthly Schedule</h2>
-            <p>Dates may vary but this is the schedule we generally stick to. Always check Meetup to confirm meeting dates and times.</p>
-            <table class="table table-striped">
-                <tr><th>When</th><th>Event</th></tr>
-                <tr><td>2nd Tuesday</td><td>In Person Dev Meetup</td></tr>
-                <tr><td>4th Tuesday</td><td>Online Dev Talks</td></tr>
-                <tr><td>Random Saturdays</td><td>Library Working Sessions</td></tr>
-            </table>
-            <iframe class="calendar-embed" title="IGDA DC event calendar" src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&showTz=0&src=ZjNiOWNlNDU3NTdhZWQyZWIzMzJlYzkwN2Y2NDkwYTE5YzJhNGE1N2IxMTZkMjNlMGM0Y2UzOWUwZDgwODI5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%239e69af"></iframe>
-        </section>
+        <!-- Stats -->
+        <div class="igdadc-stats">
+            <dl class="event-facts page-container">
+                <div>
+                    <dd>43</dd>
+                    <dt>Local Games at District Arcade</dt>
+                </div>
+                <!--<div>
+                    <dd>55</dd>
+                    <dt>DMV-made games on Steam</dt>
+                </div>-->
+                <div>
+                    <dd>2+</dd>
+                    <dt>Events per month</dt>
+                </div>
+                <div>
+                    <dd>Free</dd>
+                    <dt>and open to everyone</dt>
+                </div>
+            </dl>
+        </div>
 
-        <section>
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <img class="rounded-circle" src="images/districtarcadeEnlarged.png" alt="District Arcade logo">
+        <div class="main-content">
+            <!-- Events -->
+            <section class="events">
+                <div class="page-container">
+                    <div class="intro">
+                        <p class="eyebrow">Meetups &amp; events</p>
+                        <h2>Show up, show out, and show more</h2>
+
+                        <p>We meet in person and online every month, run free working sessions, and put local games in
+                            front of the public at <a href="districtarcade">District Arcade</a>, our annual showcase.
+                            In 2026, <strong>43 local games</strong> were on display at the MLK Library.</p>
+
+                        <p>You don't need an IGDA membership, a published game, or any experience to show up. If you're
+                            curious about making games, you're welcome.</p>
+                    </div>
+
+                    <div class="row event-types">
+                        <div class="col-md-4">
+                            <div class="event-type" style="background-image: url('images/Gallery/IMG_9795.jpg')">
+                                <h3>Dev meetups</h3>
+                                <p>Meet other local developers, show what you're working on, get feedback, and find
+                                    collaborators.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="event-type" style="background-image: url('images/Gallery/IMG_9789.jpg')">
+                                <h3>Working sessions</h3>
+                                <p>Bring your laptop and your project and get some focused work done with other devs
+                                    nearby.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="event-type" style="background-image: url('images/Gallery/IMG_9810.jpg')">
+                                <h3>Dev talks</h3>
+                                <p>Talks from developers on design, art, code, business, and everything in between,
+                                    held on our Discord.</p>
+                                <a class="button-link" href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">Join the next talk</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pitch-talk">
+                        <div>
+                            <h3>Want to present?</h3>
+                            <p>We're always looking for speakers, and first-timers are welcome. Talks can be about a
+                                technique, a postmortem, a tool, or a lesson learned the hard way.</p>
+                        </div>
+                        <a class="button-link"
+                           href="https://docs.google.com/forms/d/e/1FAIpQLSeYY3wC2L7PdPPjBuc_EuAqOJTAzRlf8hXD0I-3Z0iDW-1wEg/viewform?usp=sharing&amp;ouid=109527937533318576298"
+                           target="_blank" rel="noopener">Pitch a talk</a>
+                    </div>
                 </div>
-                <div class="col-lg-6">
-                    <h2 class="display-4">Local Showcases</h2>
-                    <p>Once a year we host <a href="districtarcade.html">District Arcade</a>, an in person event where local game devs show their games to the public. It is hosted in the Fall at the Downtown Silver Spring Library. As of 2025 we have also started a new smaller spring showcase called <a href="cherryblossomarcade.html">Cherry Blossom Arcade</a>.</p>
+            </section>
+
+            <!-- Local Showcases -->
+            <section class="local-showcases">
+                <div class="page-container">
+                    <div class="intro">
+                        <p class="eyebrow">Local showcases</p>
+                        <h2>Local games deserve an audience</h2>
+
+                        <p>Each year we put DMV-made games in front of players, families, press, and fellow developers.
+                            All of our showcases are free to attend.</p>
+                    </div>
+
+                    <div class="row align-items-center showcase district-arcade">
+                        <div class="col-lg-6">
+                            <img src="images/districtarcadeEnlarged.png" alt="District Arcade logo" loading="lazy">
+                        </div>
+
+                        <div class="col-lg-6 showcase-description">
+                            <p class="eyebrow">Every fall · MLK Library</p>
+                            <h3>District Arcade</h3>
+
+                            <p>Our flagship: a free, family-friendly showcase of games made in D.C., Maryland, and
+                                Virginia. In 2026, 43 games filled the MLK Library, alongside a day of talks co-hosted
+                                with <a href="https://www.american.edu/centers/gamecenter/" target="_blank" rel="noopener">American
+                                    University's Game Center</a> and <a href="https://www.labyrinthdc.com" target="_blank" rel="noopener">Labyrinth
+                                    Games &amp; Puzzles</a>.</p>
+
+                            <a class="button-link" href="districtarcade">See the 2026 lineup</a>
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center showcase cherry-blossom">
+                        <div class="col-lg-6 order-lg-2">
+                            <img src="images/CherryBlossomArcade2025.png" alt="Cherry Blossom Arcade flier" loading="lazy">
+                        </div>
+
+                        <div class="col-lg-6 order-lg-1 showcase-description">
+                            <p class="eyebrow">Every spring · MLK Library</p>
+                            <h3>Cherry Blossom Arcade</h3>
+
+                            <p>Launched in 2025, Cherry Blossom Arcade is a smaller spring showcase. It's a great place
+                                to show an early build or test your game with players before the fall.</p>
+
+                            <a class="button-link" href="cherryblossomarcade">See the 2026 lineup</a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+
+            <!-- Partners -->
+            <section class="partners">
+                <div class="page-container">
+                    <p class="eyebrow">Who We've Worked With</p>
+                    <h2>Made possible with our partners</h2>
+
+                    <div class="partner-list">
+                        <div class="image">
+                            <img src="images/dcpl-logo.svg" alt="D.C. Public Library" loading="lazy">
+                        </div>
+
+                        <div class="image">
+                            <img src="images/Logo-Gamecenter-900.webp" alt="American University Game Center" loading="lazy">
+                        </div>
+
+                        <div class="image">
+                            <img src="images/logo-labyrinth_games_puzzles.webp" alt="Labyrinth Games &amp; Puzzles" loading="lazy">
+                        </div>
+                    </div>
+
+                    <p>Want to support DMV developers or run an event together? <a href="mailto:igdadc@gmail.com" target="_blank" rel="noopener">Reach out to us</a></p>
+                </div>
+            </section>
+
+            <!-- Local Groups -->
+            <section class="local-groups">
+                <div class="page-container">
+                    <div class="row align-items-center">
+
+                        <div class="col-md-6">
+                            <p class="eyebrow">The DMV scene</p>
+                            <h2>Part of a larger scene</h2>
+                            <p>IGDA DC is one of many game dev communities across the region. Find groups in Baltimore,
+                                Northern Virginia, and on local campuses, and join as many as you like.</p>
+                            <a class="button-link" href="groups">Explore DMV game dev groups</a>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="images row">
+                                <div class="col-4">
+                                    <img class="image" src="images/igdabaltimore.jpg" alt="IGDA Baltimore logo" loading="lazy">
+                                </div>
+                                <div class="col-4">
+                                    <img class="image" src="images/BIGLogo.png" alt="Baltimore Indie Game Developers logo" loading="lazy">
+                                </div>
+                                <div class="col-4">
+                                    <img class="image" src="images/NOVAGD.png" alt="NOVA GD" loading="lazy">
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Schedule -->
+            <section class="schedule">
+                <div class="page-container">
+                    <p class="eyebrow">Schedule</p>
+                    <h2>A typical month</h2>
+                    <p>Dates may vary, but this is the schedule we generally stick to. Always check Meetup to confirm
+                        meeting dates and times.</p>
+
+                    <table class="table table-striped">
+                        <thead>
+                        <tr>
+                            <th scope="col">When</th>
+                            <th scope="col">Event</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>2nd Tuesday</td>
+                            <td>In-person dev meetup</td>
+                        </tr>
+                        <tr>
+                            <td>4th Tuesday</td>
+                            <td>Online dev talks</td>
+                        </tr>
+                        <tr>
+                            <td>Select Saturdays</td>
+                            <td>Library working sessions</td>
+                        </tr>
+                        </tbody>
+                    </table>
+
+                    <a class="button-link" href="https://www.meetup.com/igda-dc/" target="_blank" rel="noopener">See upcoming events on Meetup</a>
+                </div>
+            </section>
+        </div>
     </main>
 
     <div id="site-footer"></div>
 </div>
+
+<script src="js/mobile-menu.js"></script>
+<script src="js/igda-logo.js"></script>
 <script src="js/layout.js"></script>
+
 </body>
+
 </html>
