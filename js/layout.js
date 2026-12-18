@@ -24,24 +24,19 @@
 
     const BRAND = {
         name: "IGDA DC",
-        logo: "images/LogoIconBanner.png",
+        logo: "images/igdadc-logo.svg",
         home: "index.html",
     };
 
     // external: true opens the link in a new tab.
     // An entry with `items` instead of `href` becomes a dropdown menu.
     const NAV_LINKS = [
+        { label: "DMV Indies",            href: "DMV-indies.html" },
+        { label: "Local Game Dev Groups", href: "groups.html" },
+        { label: "History",               href: "history.html" },
         { label: "Events",          href: "https://www.meetup.com/igda-dc/", external: true },
         { label: "Discord",         href: "https://discord.gg/upXHsdDuQg",   external: true },
-        { label: "District Arcade", href: "districtarcade.html" },
-        {
-            label: "Info",
-            items: [
-                { label: "DMV Indies",            href: "DMV-indies.html" },
-                { label: "Local Game Dev Groups", href: "groups.html" },
-                { label: "History",               href: "history.html" },
-            ],
-        },
+        { label: "District Arcade", href: "districtarcade.html" }
     ];
 
     // `name` is both the brand color class (see site.css) and the Font Awesome brand icon.
@@ -95,9 +90,9 @@
         const brandHref = isHomePage() ? "#page-top" : BRAND.home;
 
         return `
-        <nav class="navbar navbar-custom fixed-top navbar-expand-lg">
+        <nav id="site-navbar" class="navbar navbar-custom fixed-top navbar-expand-lg">
             <div class="container px-5">
-                <a class="navbar-brand" href="${brandHref}"><img src="${BRAND.logo}" width="35" height="35" alt=""> ${BRAND.name}</a>
+                <a class="navbar-brand" href="${brandHref}"><img src="${BRAND.logo}" alt="IGDA DC logo"></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
                 <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav ms-auto">
@@ -114,11 +109,53 @@
 
     function buildFooter() {
         return `
-        <footer class="py-5 bg-black">
-            <div class="social-links">
-                ${SOCIAL_LINKS.map(socialButton).join("\n                ")}
+        <footer id="site-footer">
+            <div class="content">
+                <div class="top">
+                    <div class="left">
+                        <div class="logo-container">
+                            <img class="logo"src="images/LogoIconBanner.png" alt="IGDA DC logo">
+                        </div>
+                        <div class="links-container row">
+                            <div class="links col-4">
+                                <h3>Links</h3>
+                                <ul>
+                                    <li><a href="DMV-indies.html">DMV Indies</a></li>
+                                    <li><a href="groups.html">Local Game Dev Groups</a></li>
+                                    <li><a href="history.html">History</a></li>
+                                </ul>
+                            </div>    
+                                
+                            <div class="links col-4">
+                                <h3>Events</h3>
+                                <ul>
+                                    <li><a href="districtarcade.html">District Arcade</a></li>
+                                    <li><a href="cherryblossomarcade.html">Cherry Blossom Arcade</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="links col-4">
+                                <h3>Contact</h3>
+                                <ul>
+                                    <li><a href="mailto:${CONTACT_EMAIL}">Contact Us</a></li>
+                                </ul>
+                            </div>
+                        </div>    
+                    </div>
+                                                    
+                    <div class="right">
+                        <div class="social-links">
+                            ${SOCIAL_LINKS.map(socialButton).join("\n                ")}
+                        </div>
+                    </div>
+                </div>
             </div>
-            <p class="m-0 text-center text-white small">Contact us: ${CONTACT_EMAIL}</p>
+        
+            <div class="bottom">
+                <div class="content">
+                    <p>© 2026 <a target="_blank" href="https://www.igda.org">IGDA DC</a>, a chapter of the International Game Developers Association</p>
+                </div>
+            </div>
         </footer>`;
     }
 
@@ -142,7 +179,7 @@
         document.head.appendChild(script);
     }
 
-    mount("site-navbar", buildNavbar());
+    // mount("site-navbar", buildNavbar());
     mount("site-footer", buildFooter());
     SCRIPTS.forEach(loadScript);
 })();
