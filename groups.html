@@ -3,125 +3,265 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Local DMV Game Dev Groups</title>
+    <title>DMV Game Dev Groups | Meetups in D.C., Baltimore &amp; NoVA</title>
+    <meta name="description" content="Find game development groups across the DMV, from IGDA Baltimore, BIG, and NOVA Game Developers to college clubs at GMU, UMD, and UMBC. Curated by IGDA DC.">
+    <link rel="canonical" href="https://www.igdadc.org/groups">
     <link rel="icon" href="images/LogoIconBanner.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/site.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IGDA DC">
+    <meta property="og:title" content="Game Dev Groups in the DMV">
+    <meta property="og:description" content="Meetups, Discords, and college clubs for game developers in D.C., Maryland, and Virginia.">
+    <meta property="og:url" content="https://www.igdadc.org/groups">
+    <meta property="og:image" content="https://www.igdadc.org/images/og/groups.jpg">
+    <meta property="og:image:alt" content="Logos of game development groups in the D.C. area">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7K6M8ZX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "DMV Game Development Groups",
+            "url": "https://www.igdadc.org/groups",
+            "isPartOf": { "@type": "WebSite", "name": "IGDA DC", "url": "https://www.igdadc.org/" },
+            "mainEntity": {
+                "@type": "ItemList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "item": { "@type": "Organization", "name": "IGDA Baltimore", "sameAs": "https://discord.gg/uNznZaEcKP" } },
+                    { "@type": "ListItem", "position": 2, "item": { "@type": "Organization", "name": "Baltimore Indie Game Developers Group (BIG)", "url": "https://baltimoreindiegames.com/" } },
+                    { "@type": "ListItem", "position": 3, "item": { "@type": "Organization", "name": "NOVA Game Developers", "sameAs": "https://www.meetup.com/novagamedevs/" } },
+                    { "@type": "ListItem", "position": 4, "item": { "@type": "Organization", "name": "DC Area Unity Users Group", "sameAs": "https://www.meetup.com/washington-area-unity3d-users-group/" } },
+                    { "@type": "ListItem", "position": 5, "item": { "@type": "Organization", "name": "Swamp Goblins", "sameAs": "https://www.facebook.com/SWAMPGOBLIN666/" } },
+                    { "@type": "ListItem", "position": 6, "item": { "@type": "Organization", "name": "GADIG (George Mason University)", "url": "https://orgs.gmu.edu/gadig/" } },
+                    { "@type": "ListItem", "position": 7, "item": { "@type": "Organization", "name": "UMD Game Developers Club" } },
+                    { "@type": "ListItem", "position": 8, "item": { "@type": "Organization", "name": "UMBC Game Developers Club" } }
+                ]
+            }
+        }
+    </script>
 </head>
-<body id="page-top">
-<div class="page">
-    <div id="site-navbar"></div>
+<body>
+
+<header class="header">
+    <div class="row">
+
+        <div class="col-3 logo-container">
+            <a class="logo-link" href="/">
+                <img class="logo" src="images/igdadc-logo.svg"
+                     alt="IGDA DC logo">
+            </a>
+        </div>
+
+        <nav class="nav col-9" aria-label="Main">
+            <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                    aria-label="Open menu">
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+            </button>
+
+            <ul class="main-menu" id="main-menu">
+                <li class="nav-item"><a class="nav-link" href="DMV-indies">DMV Indies</a></li>
+                <li class="nav-item"><a class="nav-link active" href="groups">Local Groups</a></li>
+                <li class="nav-item"><a class="nav-link" href="districtarcade">District Arcade</a></li>
+                <li class="nav-item"><a class="nav-link" href="history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                        target="_blank" rel="noopener noreferrer">Events</a></li>
+                <li class="nav-item">
+                    <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                       target="_blank" rel="noopener noreferrer">
+                        Join Our Discord
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<div id="groups" class="page">
 
     <main class="page-content">
-        <h2 class="display-4">DMV Game Development Groups</h2>
-        <p>This is a directory of other local game dev groups and some basic info on them. They are open to everyone regardless of your location/experience, except for Swamp Goblins which is more focused on indies or aspiring indies in the DMV.</p>
+        <!-- Main -->
+        <section class="main">
+            <div class="page-container row">
+                <div class="col-8">
+                    <p class="eyebrow">The DMV scene</p>
+                    <h1>Game dev groups across D.C., Maryland &amp; Virginia</h1>
 
-        <div class="card-group">
-            <div class="card">
-                <img src="images/igdabaltimore.jpg" class="card-img-top" alt="IGDA Baltimore logo">
-                <div class="card-body">
-                    <h5 class="card-title">IGDA Baltimore</h5>
-                    <p class="card-text">Baltimore Branch of IGDA. Bimonthly in person meetings around Baltimore and Timonium</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.gg/uNznZaEcKP" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                    </div>
+                    <p class="lead">The DMV has a busy game dev scene, and IGDA DC is just one part of it.</p>
+
+                    <p>Here are other local groups worth joining, from Baltimore to Northern Virginia. Most are open to everyone, whatever your location or experience. Go to as many as you like. The best way to grow as a developer is to meet more developers.</p>
                 </div>
             </div>
+        </section>
 
-            <div class="card">
-                <img src="images/NOVAGD.png" class="card-img-top" alt="NOVA Game Developers logo">
-                <div class="card-body">
-                    <h5 class="card-title">NOVA Game Developers</h5>
-                    <p class="card-text">Monthly in person meetups and working sessions in Northern Virginia.</p>
-                    <div class="card-buttons">
-                        <a href="https://www.meetup.com/novagamedevs/" class="btn btn-primary meetup"><i class="fa-brands fa-meetup"></i> Meetup</a>
+        <!-- Groups -->
+        <section class="groups" aria-labelledby="groups-heading">
+            <div class="page-container">
+                <h2 id="groups-heading" class="visually-hidden">All groups</h2>
+
+                <div class="groups-toolbar">
+                    <!-- Shown by js/groups.js. Hidden when JavaScript is off, so every card simply shows. -->
+                    <div class="groups-filters" role="group" aria-label="Filter groups" hidden>
+                        <button type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" data-filter="community" aria-pressed="false">Community</button>
+                        <button type="button" data-filter="college" aria-pressed="false">College clubs</button>
+                        <button type="button" data-filter="dc" aria-pressed="false">D.C. metro</button>
+                        <button type="button" data-filter="baltimore" aria-pressed="false">Baltimore</button>
+                        <button type="button" data-filter="maryland" aria-pressed="false">Maryland</button>
+                        <button type="button" data-filter="nova" aria-pressed="false">Northern Virginia</button>
+                        <button type="button" data-filter="online" aria-pressed="false">Online</button>
                     </div>
+                    <p class="groups-count" aria-live="polite"><span data-groups-count>8</span> groups</p>
                 </div>
-            </div>
 
-            <div class="card">
-                <img src="images/BIGLogo.png" class="card-img-top" alt="BIG logo">
-                <div class="card-body">
-                    <h5 class="card-title">Baltimore Indie Game Developers Group (BIG)</h5>
-                    <p class="card-text">Two meetups a month. One online, one in person</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.gg/EC6uz99Sd5" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                        <a href="https://www.meetup.com/baltimore-indie-game-developers-group/photos/" class="btn btn-primary meetup"><i class="fa-brands fa-meetup"></i> Meetup</a>
-                        <a href="https://baltimoreindiegames.com/" class="btn btn-primary">Website</a>
-                    </div>
+                <!-- To add a group: copy a card, change its text and links, and set data-tags.
+                     Tags: community college dc baltimore maryland nova online -->
+                <ul class="groups-grid">
+                    <li class="group-card" data-tags="community baltimore">
+                        <img src="images/igdabaltimore.jpg" alt="IGDA Baltimore logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Baltimore</span></p>
+                            <h3>IGDA Baltimore</h3>
+                            <p class="group-meta">Every other month · In person</p>
+                            <p>The Baltimore chapter of the IGDA, our neighbors up I-95, meeting around Baltimore and Timonium.</p>
+                            <p class="group-links">
+                                <a href="https://discord.gg/uNznZaEcKP" rel="noopener" target="_blank">Discord<span class="visually-hidden">: IGDA Baltimore</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="community baltimore online">
+                        <img src="images/BIGLogo.png" alt="Baltimore Indie Game Developers Group logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Baltimore</span><span class="tag">Online</span></p>
+                            <h3>Baltimore Indie Game Developers (BIG)</h3>
+                            <p class="group-meta">Twice a month · One online, one in person</p>
+                            <p>A community of indie developers in and around Baltimore.</p>
+                            <p class="group-links">
+                                <a href="https://discord.gg/EC6uz99Sd5" rel="noopener" target="_blank">Discord<span class="visually-hidden">: BIG</span></a>
+                                <a href="https://www.meetup.com/baltimore-indie-game-developers-group/" rel="noopener" target="_blank">Meetup<span class="visually-hidden">: BIG</span></a>
+                                <a href="https://baltimoreindiegames.com/" rel="noopener" target="_blank">Website<span class="visually-hidden">: BIG</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="community nova">
+                        <img src="images/NOVAGD.png" alt="NOVA Game Developers logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Northern Virginia</span></p>
+                            <h3>NOVA Game Developers</h3>
+                            <p class="group-meta">Monthly · In person</p>
+                            <p>Meetups and working sessions for developers on the Virginia side of the river.</p>
+                            <p class="group-links">
+                                <a href="https://www.meetup.com/novagamedevs/" rel="noopener" target="_blank">Meetup<span class="visually-hidden">: NOVA Game Developers</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="community online">
+                        <img src="images/UnityUserGroup.png" alt="DC Area Unity Users Group logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Online</span></p>
+                            <h3>DC Area Unity Users Group</h3>
+                            <p class="group-meta">Monthly · Online</p>
+                            <p>Unity developers sharing projects, techniques, and lessons learned.</p>
+                            <p class="group-links">
+                                <a href="https://www.meetup.com/washington-area-unity3d-users-group/" rel="noopener" target="_blank">Meetup<span class="visually-hidden">: DC Area Unity Users Group</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="community dc">
+                        <img src="images/swampgoblin.png" alt="Swamp Goblins logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">D.C. metro</span><span class="tag tag-accent">Indie focus</span></p>
+                            <h3>Swamp Goblins</h3>
+                            <p class="group-meta">Collective · D.C. area</p>
+                            <p>A collective of indie and aspiring indie developers in the greater D.C. metro area.</p>
+                            <p class="group-links">
+                                <a href="https://discord.gg/vtFhEw8kd2" rel="noopener" target="_blank">Discord<span class="visually-hidden">: Swamp Goblins</span></a>
+                                <a href="https://www.facebook.com/SWAMPGOBLIN666/" rel="noopener" target="_blank">Facebook<span class="visually-hidden">: Swamp Goblins</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="college nova">
+                        <img src="images/3WuSNcWG_400x400.png" alt="GADIG logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Northern Virginia</span><span class="tag tag-accent">College · GMU</span></p>
+                            <h3>GADIG</h3>
+                            <p class="group-meta">George Mason students</p>
+                            <p>GMU's game development club, where students team up to build large game projects.</p>
+                            <p class="group-links">
+                                <a href="https://discord.gg/Ha5BGC4fCt" rel="noopener" target="_blank">Discord<span class="visually-hidden">: GADIG</span></a>
+                                <a href="https://orgs.gmu.edu/gadig/" rel="noopener" target="_blank">Info<span class="visually-hidden">: GADIG</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="college maryland">
+                        <img src="images/umdgdc.png" alt="UMD Game Developers Club logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Maryland</span><span class="tag tag-accent">College · UMD</span></p>
+                            <h3>UMD Game Developers Club</h3>
+                            <p class="group-meta">University of Maryland students</p>
+                            <p>The game developers club at the University of Maryland, College Park.</p>
+                            <p class="group-links">
+                                <a href="https://discord.gg/X3gJ9azWbE" rel="noopener" target="_blank">Discord<span class="visually-hidden">: UMD Game Developers Club</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="group-card" data-tags="college baltimore maryland">
+                        <img src="images/umbcgdc.png" alt="UMBC Game Developers Club logo" width="96" height="96" loading="lazy">
+                        <div class="group-body">
+                            <p class="group-tags"><span class="tag">Baltimore</span><span class="tag tag-accent">College · UMBC</span></p>
+                            <h3>UMBC Game Developers Club</h3>
+                            <p class="group-meta">UMBC students</p>
+                            <p>The game developers club at the University of Maryland, Baltimore County.</p>
+                            <p class="group-links">
+                                <a href="https://discord.com/invite/k9QKByV" rel="noopener" target="_blank">Discord<span class="visually-hidden">: UMBC Game Developers Club</span></a>
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+
+                <p class="groups-empty" hidden>No groups match that filter yet. Know one? Tell us on <a href="https://discord.gg/upXHsdDuQg">Discord</a>.</p>
+                <p class="groups-note">College clubs are usually open only to their own students, but many share showcases and jams publicly.</p>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="groups-cta">
+            <div class="page-container">
+                <div>
+                    <p class="eyebrow">Get listed</p>
+                    <h2>Run a game dev group in the DMV?</h2>
+                    <p>Message an admin on our Discord and we'll add you. Looking for games instead? Browse DMV Indies.</p>
                 </div>
+                <p class="groups-cta-links">
+                    <a class="button-link" href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">Get your group listed</a>
+                    <a class="button-outline" href="DMV-indies">DMV Indies</a>
+                </p>
             </div>
-        </div>
-
-        <div class="card-group">
-            <div class="card">
-                <img src="images/UnityUserGroup.png" class="card-img-top" alt="DC Area Unity Users Group logo">
-                <div class="card-body">
-                    <h5 class="card-title">DC Area Unity Users Group</h5>
-                    <p class="card-text">A group for Unity users to share their projects and knowledge. Virtual meetings once a month.</p>
-                    <div class="card-buttons">
-                        <a href="https://www.meetup.com/washington-area-unity3d-users-group/" class="btn btn-primary meetup"><i class="fa-brands fa-meetup"></i> Meetup</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/swampgoblin.png" class="card-img-top" alt="Swamp Goblins logo">
-                <div class="card-body">
-                    <h5 class="card-title">Swamp Goblins</h5>
-                    <p class="card-text">SWAMPGOBLIN IS A COLLECTIVE OF INDIE GAME DEVELOPERS IN THE GREATER DC METRO AREA</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.gg/vtFhEw8kd2" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                        <a href="https://www.facebook.com/SWAMPGOBLIN666/" class="btn btn-primary facebook"><i class="fa-brands fa-facebook"></i> Facebook</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card-spacer"></div>
-        </div>
-
-        <h2 class="display-4">College Game Development Groups</h2>
-        <p>These are college game dev groups from local universities. Membership is usually only open to people who attend that university.</p>
-
-        <div class="card-group">
-            <div class="card">
-                <img src="images/3WuSNcWG_400x400.png" class="card-img-top" alt="GADIG logo">
-                <div class="card-body">
-                    <h5 class="card-title">GADIG</h5>
-                    <p class="card-text">A GMU club where students make large game projects together.</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.gg/Ha5BGC4fCt" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                        <a href="https://orgs.gmu.edu/gadig/" class="btn btn-primary">Info</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/umdgdc.png" class="card-img-top" alt="UMD Game Developers Club logo">
-                <div class="card-body">
-                    <h5 class="card-title">UMD Game Developers Club</h5>
-                    <p class="card-text">University of Maryland College Park Game Developers Club</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.gg/X3gJ9azWbE" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/umbcgdc.png" class="card-img-top" alt="UMBC Game Developers Club logo">
-                <div class="card-body">
-                    <h5 class="card-title">UMBC Game Developers Club</h5>
-                    <p class="card-text">University of Maryland Baltimore County Game Developers Club</p>
-                    <div class="card-buttons">
-                        <a href="https://discord.com/invite/k9QKByV" class="btn btn-primary discord"><i class="fa-brands fa-discord"></i> Discord</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>
 </div>
+<script src="js/mobile-menu.js"></script>
 <script src="js/layout.js"></script>
+<script src="js/groups.js" defer></script>
 </body>
 </html>
