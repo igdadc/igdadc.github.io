@@ -16,7 +16,7 @@
  *     "description": "Plain text.",                      optional
  *     "people":      [ { "name": "Jane Doe", "role": "President" } ],
  *                                                        optional: board members, speakers, organizers
- *     "links":       [ { "label": "Event page", "href": "districtarcade2024.html" } ]
+ *     "links":       [ { "label": "Event page", "href": "district-arcade-2024.html" } ]
  *                                                        optional
  *   }
  */

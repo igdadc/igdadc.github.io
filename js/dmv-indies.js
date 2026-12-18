@@ -4,7 +4,7 @@
  * filters and search box, then hides games that don't match. Without JavaScript, the controls
  * stay hidden and every game shows.
  *
- * The filter and search go into the URL (DMV-indies?filter=coming-soon&q=puzzle),
+ * The filter and search go into the URL (dmv-games?filter=coming-soon&q=puzzle),
  * so a filtered view can be shared or bookmarked.
  */
 (function () {
