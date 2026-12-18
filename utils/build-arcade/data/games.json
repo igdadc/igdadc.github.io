@@ -1,0 +1,1488 @@
+[
+  {
+    "name": "Inverted Journey",
+    "steamId": 2883130,
+    "status": "featured",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Jimmy C",
+      "blurb": "Inverted Journey is a mind-bending puzzle platformer where you can enter the negative space of levels. Use this unique ability to solve strange puzzles, collect hidden treasures, and journey on a quest to save your little brother from a terrible fate.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2883130/2cf56fed3a9665d1b8315467a6eb1a7bb4ef5756/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Mage Farm",
+    "steamId": 4594090,
+    "status": "featured",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Potaco Studio",
+      "blurb": "Farm together, fight together! Join with friends online or locally to grow elemental crops, brew powerful potions, and defend your farm.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594090/e90b1e16dcb9d2c1e8484ae4762e162970c147ed/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "King Scribble",
+    "steamId": 4234290,
+    "status": "featured",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Scribble Logic, LLC",
+      "blurb": "Explore the Sketchbook World as you help navigate King Scribble back to the Doodle Kingdom! Draw platforms and objects to solve puzzles, defeat enemies, and find secrets!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234290/418b00c4f427824cfaa139e006242a01a7f1f760/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Caterpillar King",
+    "steamId": 3916610,
+    "status": "featured",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Kabob Lover",
+      "blurb": "Protect a hungry Caterpillar and guide him home in this turn-based puzzle strategy game about friendship, responsibility, and finding a family.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3916610/09ec520016b53d7f065c0e3620ff60c9e9171a07/header.jpg",
+      "releaseDate": "2026-07-08"
+    }
+  },
+  {
+    "name": "The Box is Alive",
+    "steamId": 3961120,
+    "status": "featured",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Ludocratic Games",
+      "blurb": "Roll, tumble, and launch your way to delivery in this wacky physics-based 3D platformer! Master chaotic controls, unpack new abilities, and pick up fellow packages as you ship it to your final destination.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3961120/382a836f0a5d8b95d47d85c2e2bd381ae805a885/header.jpg",
+      "releaseDate": "2026-07-25"
+    }
+  },
+  {
+    "name": "BLUMA",
+    "steamId": 3032520,
+    "status": "released",
+    "releaseDate": "2025-11-09",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Potaco Studio",
+      "blurb": "Join Bluma in this cozy puzzle-platforming adventure where you make the platforms. It’s up to Bluma, a magical chinchilla, to unite the elemental realms by solving physics-based puzzles and farming vegetables.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3032520/header.jpg",
+      "releaseDate": "2025-11-17"
+    }
+  },
+  {
+    "name": "Vice Versa",
+    "steamId": 4078670,
+    "status": "released",
+    "releaseDate": "2026-03-20",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fishagon LLC",
+      "blurb": "Play solo or with up to 5 players in this strategic card-stacking challenge. Place your entire deck on ascending and descending stacks, use clever resets, and survive two unique modes filled with tense, cooperative decision-making.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078670/4c2bc7448fab37d5cb3829eca56992e9d4c2c5c6/header.jpg",
+      "releaseDate": "2026-03-20"
+    }
+  },
+  {
+    "name": "Boring Movies",
+    "steamId": 1792500,
+    "status": "released",
+    "releaseDate": "2024-11-05",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fishagon LLC",
+      "blurb": "Challenge your friends to identify famous movies based on your most boring possible description of the plot! Can you stump them or are your friends actual true cinema fanatics that can name Citizen Kane from the most minute detail?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792500/header.jpg",
+      "releaseDate": "2024-11-05"
+    }
+  },
+  {
+    "name": "Git Gud",
+    "steamId": 1490570,
+    "status": "released",
+    "releaseDate": "2025-06-17",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fishagon LLC",
+      "blurb": "A command-line puzzle game where you solve Git word problems by typing real Git commands. From beginner basics to advanced rebasing, master 100 levels of version control challenges and become a Git legend, one commit at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490570/88fe8479154764080427ee0b703b2b72447740a4/header.jpg",
+      "releaseDate": "2025-06-17"
+    }
+  },
+  {
+    "name": "Dexsweeper",
+    "steamId": 3819510,
+    "status": "released",
+    "releaseDate": "2025-11-13",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fishagon LLC",
+      "blurb": "In DexSweeper, the cursor never stops moving. Use the joystick or mouse to guide your movement, then time your tile reveals carefully--one wrong move could be your last!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3819510/6d92a431630be001667a7da561938d84714264c2/header.jpg",
+      "releaseDate": "2025-11-04"
+    }
+  },
+  {
+    "name": "Toroban",
+    "steamId": 1961850,
+    "status": "released",
+    "releaseDate": "2025-12-01",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Hebert Games LLC",
+      "blurb": "Toroban is an infinitely wrapping puzzle game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1961850/144ce98ac3f2b8e4b9272e0096098c3d13ed35fc/header.jpg",
+      "releaseDate": "2025-12-01"
+    }
+  },
+  {
+    "name": "Crypt Crawler",
+    "steamId": 2627640,
+    "status": "released",
+    "releaseDate": "2025-09-23",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Wild Domain",
+      "blurb": "Descend 16 monster-filled levels to close the gate to the Underworld in this top-down tower defense dungeon crawler. Gather resources, discover blueprints, and build defensive towers to slice, dice, zap, and explode undead hordes. Play solo or 2-4 players online and local co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627640/header.jpg",
+      "releaseDate": "2025-09-23"
+    }
+  },
+  {
+    "name": "Nekomancer of Nowhere",
+    "steamId": 3180290,
+    "status": "released",
+    "releaseDate": "2025-10-31",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Standing Cat",
+      "blurb": "Draw spells on your screen as the Nekomancer! Swap between the realms of life and death, revive ghosts, and uncover Tombstone Tower's haunting truth!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180290/e1275b5e1f84484fe2db3563bdec3123f367a046/header.jpg",
+      "releaseDate": "2025-10-31"
+    }
+  },
+  {
+    "name": "Slip n' Slime",
+    "steamId": 1151990,
+    "status": "released",
+    "releaseDate": "2025-08-25",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Wild Magic Studio",
+      "blurb": "Slip 'n slide around this casual puzzle adventure! Be a cute slime and explore a magical world. Only stop sliding when you run into something -- SPLAT! Perfect to pick up 'n play for a minute or binge in a weekend.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151990/header.jpg",
+      "releaseDate": "2025-08-28"
+    }
+  },
+  {
+    "name": "Hook Line and Sniper",
+    "steamId": 3143190,
+    "status": "released",
+    "releaseDate": "2025-03-07",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "ItellaItella",
+      "blurb": "You are a fish. Armed with your grappling hook-equipped sniper rifle, go on the ultimate krilling spree in Hook Line & Sniper! In this fast-paced arcade shooter, rack up points by mastering your arsenal and maximizing your style.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3143190/header.jpg",
+      "releaseDate": "2025-03-07"
+    }
+  },
+  {
+    "name": "Scarlet City of Devils",
+    "steamId": 1449730,
+    "status": "released",
+    "releaseDate": "2025-03-07",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Shademare",
+      "blurb": "A demon punk hack and slash adventure game! Explore the city of Elovelle at your own discretion and take down the toughest thugs this game has to offer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449730/26b493bfe9fa7fb9e075e40d59bd1daaf36cc057/header.jpg",
+      "releaseDate": "2025-03-07"
+    }
+  },
+  {
+    "name": "Crab Crawl",
+    "steamId": 3254550,
+    "status": "released",
+    "releaseDate": "2024-11-11",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "PatientRock LLC",
+      "blurb": "A short, cheerful action-adventure game where you guide a crab in search of food. Avoid a variety of predators, sea-born obstacles, litterers, rival crustaceans, and explore the hostile waters to find all the tasty treats and save the bay along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254550/header.jpg",
+      "releaseDate": "2024-11-11"
+    }
+  },
+  {
+    "name": "Station Zeta",
+    "steamId": 2950320,
+    "status": "released",
+    "releaseDate": "2024-07-18",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Porch Weather Games",
+      "blurb": "Run, jump, shoot, and think your way to safety in this retro-inspired 2D puzzle-platformer. Station Zeta is out of control, and you'll have to deal with crazed robots, terribly designed station machinery, and blatant safety hazards as you try to make your escape across 35 levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950320/b58cc50a654a748a8b3fdea0fcd4713ab1bd7b48/header.jpg",
+      "releaseDate": "2024-07-16"
+    }
+  },
+  {
+    "name": "The Sand Knight",
+    "steamId": 1998350,
+    "status": "released",
+    "releaseDate": "2024-01-10",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "LAN Line Games",
+      "blurb": "Kill your foes and power up your mech in this combat-heavy game of destruction and mayhem. Maneuver around the battlefield, avoiding enemy fire while dishing it out in kind.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998350/header.jpg",
+      "releaseDate": "2024-01-10"
+    }
+  },
+  {
+    "name": "Mooselutions",
+    "steamId": 2287140,
+    "status": "released",
+    "releaseDate": "2024-01-03",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Ted Bendixson",
+      "blurb": "Explore a puzzling forest full of cute (but pesky) moose who anger easily.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287140/header.jpg",
+      "releaseDate": "2024-01-03"
+    }
+  },
+  {
+    "name": "Train Your Minibot",
+    "steamId": 713740,
+    "status": "released",
+    "releaseDate": "2021-01-10",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fishagon LLC",
+      "blurb": "Time to test your new robotics club project! Use household objects to build obstacle courses and then take control of a miniature robot to platform your way to the finishline!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/713740/header.jpg",
+      "releaseDate": "2021-06-30"
+    }
+  },
+  {
+    "name": "Sunset High",
+    "steamId": 2997880,
+    "status": "released",
+    "releaseDate": "2025-07-23",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Turnip Games",
+      "blurb": "Your crush is missing. They texted you last night. And now you’re reliving the same day over and over. Welcome to Sunset High — where drama, dilemmas, and time loops collide in this narrative-driven, 2D adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2997880/header.jpg",
+      "releaseDate": "2025-07-23"
+    }
+  },
+  {
+    "name": "Blood On The Thames",
+    "steamId": 2732790,
+    "status": "released",
+    "releaseDate": "2024-10-31",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Team Firestorm",
+      "blurb": "A murder mystery puzzle game with visual novel elements in a Gothic, Lovecraftian world. Collect clues, solve puzzles, interrogate suspects, and uncover the mystery surrounding the death of Mini’s husband.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2732790/header.jpg",
+      "releaseDate": "2024-10-31"
+    }
+  },
+  {
+    "name": "UNBEATABLE",
+    "steamId": 2240620,
+    "status": "released",
+    "releaseDate": "2025-12-09",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "D-CELL GAMES",
+      "blurb": "UNBEATABLE is a rhythm adventure where music is illegal and you do crimes. Follow the story of Beat and her band on the run, in a narrative experience full of big emotions powered by arcade-flawless rhythm gameplay.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg",
+      "releaseDate": "2025-12-09"
+    }
+  },
+  {
+    "name": "Heart_is_Muscle",
+    "steamId": 1978970,
+    "status": "released",
+    "releaseDate": "2022-10-01",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "HeidenGames",
+      "blurb": "Flex your muscles, bake cookies and save the world! Heart is Muscle is a quirky RPG-VN where every action you take moves time forward!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1978970/header.jpg",
+      "releaseDate": "2022-10-14"
+    }
+  },
+  {
+    "name": "Camp Keepalive",
+    "steamId": 3637630,
+    "status": "released",
+    "releaseDate": "2025-07-14",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Porch Weather Games",
+      "blurb": "Camp Keepalive: Endless Summer is a turn-based strategy game set in a camp straight out of an 80's horror movie. Save the helpless and dull-witted campers from an onslaught of monsters with a team of counselors, each with their own unique abilities.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3637630/dac6e106f90c25fa39d1786fdfef50f270f6df9b/header.jpg",
+      "releaseDate": "2025-07-14"
+    }
+  },
+  {
+    "name": "Tahitian Drifting",
+    "steamId": 3565460,
+    "status": "released",
+    "releaseDate": "2025-06-25",
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Pixel Pushers Union 512",
+      "blurb": "A tropical anti-gravity racing game from the depths of a long-lost arcade cabinet that will have you cruising through lush, remote Polynesian islands with a draft-based boost system that fosters tight-knit competition between players",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565460/7d289a0452e032e7c301eaf6ed77ed636a417669/header.jpg",
+      "releaseDate": "2025-06-25"
+    }
+  },
+  {
+    "name": "Rebellion Stryker",
+    "steamId": 3255320,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Sinistral Arts",
+      "blurb": "Run and gun, slide and slash your way through a bounty hunting adventure. Fly solo or team up with 6 friends to challenge levels and bosses inspired by 16-bit and arcade classics.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255320/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Untold Depths",
+    "steamId": 3472960,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 2,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "ModdingWeaver",
+      "blurb": "A deep sea spear fishing horror game where going alone is deadly. As contract fisherman, dive into the endless abyss to harvest fish meat and fund your next descent. Beware the lurking horrors and try to make it back in one piece...",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472960/a84ac790c4327b8f9d6362eed3f5089610e3509c/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Schism",
+    "steamId": 2616570,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Far Owl Studios",
+      "blurb": "You are a double agent between a break-off religious sect and an inquisition within a holy city. Gather intelligence from both sides, solve their puzzles, navigate between dark-truths, and collect insights to write reports that give you the power to shape an inevitable conflict to come...",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2616570/139a6f5a225748b36d60d638e12a1f1913572ad9/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Compass Lost",
+    "steamId": 2870390,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Gill Games LLC",
+      "blurb": "Explore procedurally generated ancient ruins filled with traps, puzzles, and treasure! Seek fame and fortune alone or with a party but beware! Signs of ancient curses are everywhere and escaping with your plunder and your life may prove to be the ultimate challenge.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870390/69cebb444884f000b62e46cbcaab00c6881f777c/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Bake Until Done",
+    "steamId": 3392220,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Space Cadet Interactive",
+      "blurb": "Bake Until Done is a baking-themed, turn-based roguelite. Take control of a muffin as you battle devious desserts to break the spell of a magical bakery that is endangering your town. Fight back with your muffin’s morsels, but be careful not to lose too much…",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3392220/df90648d89ba323e48643b17fb96c907f6d17180/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Cloud Sculptor",
+    "steamId": 4101700,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "M0ZRAT",
+      "blurb": "Sculpt your way through puzzles and platforming using a frog, a laser beam, and other classic sculpting tools!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4101700/85e272de6872598b20c99f5bc9f333a2588bdb59/header.jpg",
+      "releaseDate": "2026-08-09"
+    }
+  },
+  {
+    "name": "Blue Ridge Hunting",
+    "steamId": 2434930,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Jade Meadows",
+      "blurb": "Blue Ridge Hunting is a co-op horror game set in the Appalachian Mountains. Solo or with friends, investigate, document, and hunt cryptids based on real sightings, legends, and paranormal phenomena from the region.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434930/4a43c4caf14cb7029770a482b7bc50525ad685a4/header.jpg",
+      "releaseDate": "2026-10-26"
+    }
+  },
+  {
+    "name": "Wish Creatures",
+    "steamId": 3094990,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Forte & Friends",
+      "blurb": "Turn your monsters into stars and wish on them in turn-based battle!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3094990/5da9bbb967f464047194d187ba19713ae2fbd4c0/header.jpg",
+      "releaseDate": "2026-08-14"
+    }
+  },
+  {
+    "name": "Clean Corps",
+    "steamId": 2828410,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Alex James",
+      "blurb": "Clean Corps is a first person shooter that sees you take the role of a trash collecting superhero created by a child to inspire others to help clean his local beach! Use your vacuum arm to shoot enemies and suck up garbage to clear each level as fast as you can and take out the trash!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828410/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Dante's 9",
+    "steamId": 3293350,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Tempura Cat Games",
+      "blurb": "Dante's 9 is a roguelite action-platformer fused with a deckbuilder, where you use powerful cards in real time combat encounters. Customize and upgrade your cards to battle through the depths of the underworld as Dante the cat. Can you reach the 9th circle before its too late?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293350/ce2c439c898590631272387a46f0c85bb15e9df1/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Primest Evil",
+    "steamId": 3011090,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Pixel Constructor, LLC",
+      "blurb": "BETRAYAL! As the Prime Evil, you were once the greatest force for bad there was in your slice of the universe...until you got a knife in your back for all your efforts. Rise from your grave again and again in this comedic cartoon roguelike adventure!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011090/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Fire and Rescue",
+    "steamId": 2784030,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Skyboy Games",
+      "blurb": "Fires have broken out all over the city! Use your portable water tank to extinguish raging fires and carry innocent civilians to safety. Play by yourself or simultaneously with a friend to see who is the best fire-fighter in FIRE AND RESCUE!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784030/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Sudoban",
+    "steamId": 2507380,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Jadeus Games",
+      "blurb": "Embark on a serene puzzle journey with Sudoban, a fresh twist on the beloved logic puzzle! Carefully maneuver shapes on the grid to fill the highlighted rows and columns, solving hand-crafted minimalistic puzzles. Unwind, challenge your mind, and embrace the tranquil joy of logical problem-solving!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507380/59743db382297b2c914874402a62995ff70c751e/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "RPGirl",
+    "steamId": 2916660,
+    "status": "coming-soon",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Yellow Buttons",
+      "blurb": "Explore a cute '90s console RPG from the inside out as marooned cosmic magical girl, Mack. Battle and befriend an adorable menagerie of beasties via turn-based combat and personalized story sequences. Power up, pummel bosses, redesign dungeons, and hatch an escape plan from this game-within-a-game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916660/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "PictoPull",
+    "steamId": 1820790,
+    "status": "earlier",
+    "releaseDate": "2023-03-01",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Screen Smith Studios",
+      "blurb": "3D block puzzles built from pixel art! Push, pull, and climb on the blocks of a PictoPull puzzle in order to reach the goal. Create your own puzzles and share them!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1820790/header.jpg",
+      "releaseDate": "2023-03-29"
+    }
+  },
+  {
+    "name": "Give the People What They Want",
+    "steamId": 1594440,
+    "status": "earlier",
+    "releaseDate": "2022-05-06",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Starlight Vintage Studios",
+      "blurb": "A VR Game where you take on odd jobs, become your ideal self, and throw things at customers' faces.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594440/header.jpg",
+      "releaseDate": "2022-05-06"
+    }
+  },
+  {
+    "name": "The Girl Who Sees",
+    "steamId": 1551480,
+    "status": "earlier",
+    "releaseDate": "2021-06-21",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "InterIntellectus NFP",
+      "blurb": "The Girl Who Sees is a point-and-click adventure and tactical RPG hybrid that explores WWII history and Philippine fantasy. In 1945, young Quina discovers the mythical realm as her village survives under Japanese occupation. Two game styles: turn-based battles or cultural trivia.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551480/header.jpg",
+      "releaseDate": "2021-06-11"
+    }
+  },
+  {
+    "name": "Bewildebots",
+    "steamId": 1014790,
+    "status": "earlier",
+    "releaseDate": "2019-06-01",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Jadeus Games",
+      "blurb": "Bewildebots is a brain-frying new take on the puzzle genre that requires the player to direct up to 10 robots at once to a set of corresponding teleporters. Each move is a command that is sent to every robot at the same time, which each robot will perform based on the way it is facing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1014790/header.jpg",
+      "releaseDate": "2019-06-03"
+    }
+  },
+  {
+    "name": "Robot Legions Reborn",
+    "steamId": 490880,
+    "status": "earlier",
+    "releaseDate": "2016-03-01",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Skyboy Games",
+      "blurb": "Shoot in all directions to destroy legions of hostile robots. Upgrade your weapons to become the ultimate robot hunter. Challenge yourself with Hard and Arcade modes, both new to Robot Legions Reborn.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490880/header.jpg",
+      "releaseDate": "2016-07-19"
+    }
+  },
+  {
+    "name": "Ooki Ooki Blocks",
+    "steamId": 399910,
+    "status": "earlier",
+    "releaseDate": "2011-03-01",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Studio Work3",
+      "blurb": "Ookibloks combines the spirit of classic action puzzlers with a bright visual style and an ultra-catchy soundtrack. In this game you help Ooki the Monkey collect all his stolen bananas while avoiding enemies like crabs, ghosts, piranhas and the all-powerful Devil Cat.​",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399910/header.jpg",
+      "releaseDate": "2015-10-08"
+    }
+  },
+  {
+    "name": "Frog World",
+    "steamId": 3073290,
+    "status": "earlier",
+    "releaseDate": "2024-08-15",
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Kabob Lover",
+      "blurb": "Venture into the depths of the Swamp as an adorable frog! Grapple, swing, jump, and swim to complete a secret quest in this short side scrolling adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073290/header.jpg",
+      "releaseDate": "2024-08-15"
+    }
+  },
+  {
+    "name": "Aurora Nova",
+    "steamId": 2582460,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Ex Astra Studios",
+      "blurb": "Aurora Nova is a story-driven, scifi Roguelike deckbuilder where the player is a member of an advanced species struggling to avoid extinction. Upgrade your vessels & their capabilities. Find unique events throughout the galaxy as you prepare to fight the greatest threat the Milky Way's ever seen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582460/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Scrap Seas",
+    "steamId": 1535810,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Fun Freighter Games LLC.",
+      "blurb": "Scrap Seas is an action-roguelike shooter about customizing your murder-boat to battle robots, dieselpunk pirates, sea monsters, and huge bosses! Travel through a generated campaign of fast-paced battles, broken up by shops and random events. Just don’t die, because death is a permanent condition!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1535810/0830a38c5c3cd9f433cd126311f1641052619078/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "No Rest for the Weary",
+    "steamId": 3529140,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "Tumble Arts",
+      "blurb": "A 2D Action RPG Inspired by Persona and 2D Zelda games. No Rest for the Weary combines social simulation, dungeon crawling, and an emotional story full of impactful decisions with retro-inspired visuals.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3529140/26b05d60f41c71693c8c7053f94df93837a716f4/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Hero Bot",
+    "steamId": 2595100,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "FellsSwordGames",
+      "blurb": "\"HeroBot!\" Is a 2d platformer inspired by Kirby and MegaMan. You play as HeroBot a robot that can grab and absorb your enemies and use their powers against them. You can also absorb two powers and mix them together for a stronger power. Absorb and mix powers to adapt to any situation!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2595100/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Over Many Waters",
+    "steamId": 2593640,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "MultiMediaVerse LLC",
+      "blurb": "Over Many Waters is an exciting Mesoamerican adventure of seafaring and exploration. Play as young Leo, a lost-at-sea Spanish explorer of Spanish and Aztec descent. Adventure the isles of the Azurian Sea, a series of ancient islands and waterways under threat of curse, war, piracy, and invasion.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593640/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Fault and Fragment",
+    "steamId": 1111150,
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "developer": "One Million Machine",
+      "blurb": "Fault & Fragment is a game about exploring the ghost of a world, searching for a way to lay it to rest. Travel far, contend with terrible foes, and reignite the leylines that once powered your kingdom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1111150/header.jpg",
+      "releaseDate": null
+    }
+  },
+  {
+    "name": "Art Attack",
+    "steamId": 3238010,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Art Attack",
+      "developer": "Solidplasma Studios",
+      "blurb": "Art Attack is an action roguelike with a unique paint based combat system, and a distaste for GenAI.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238010/37b12c3e7826952691067dffe489426dfbc6dde3/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Aurora Sol",
+    "steamId": 4539130,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Aurora Sol",
+      "developer": "Aura Studios Online",
+      "blurb": "Blamed for a catastrophe in Earth’s orbit, you’re a Space Salvager traveling the Solar System to clear your name. Steer drifting blocks through a zero-gravity sphere, match colors, and chain massive clears against real NASA imagery and an original soundtrack. Play solo, versus, or in VR.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4539130/4f90534a4bfddeb3037d6cf7e319904420df89a7/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Batara: Fate Unbound",
+    "steamId": 3941680,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "BATARA: FATE UNBOUND",
+      "developer": "UNFATED STUDIOS",
+      "blurb": "Step forth as Moriyan, The Unfated, and battle your way through the shattered lands of Urvara —inspired by the rich visual culture of Indonesia. Master parry-focused combat, clash with ambitious gods, find beauty in decay, and cleanse this world of corruption.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3941680/d88d84f7a96e21d03333d2c4cfe081a2a48b3cfe/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Daibouken Yarinaosu",
+    "steamId": 3148500,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Daibouken: Yarinaosu",
+      "developer": "Virtuality Labs",
+      "blurb": "\"Daibouken: Yarinaosu\" is an Action Adventure RPG where players explore vibrant worlds, solve puzzles, clear dungeons, and battle foes within a mysterious time loop. Join Aurora as she navigates a fate intertwined with gods and time itself.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3148500/32f481b8ec2cf998189e3f4eed455a5dff5c5898/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Delicious Ducks",
+    "steamId": 4624070,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Delicious Ducks",
+      "developer": "Starhorse Games",
+      "blurb": "Delicious Ducks is a chaotic local multiplayer party game for up to 4 players, where you play as ducks to stack falling food, throw explosive ingredients, avoid environmental hazards, and score points before you blow up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4624070/c41a7c0ddbf9d1bb51b96dae57b52b55b8d01d67/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Dukkido",
+    "steamId": 3186280,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Dukkido",
+      "developer": "MariSuCho",
+      "blurb": "Recruit an army of minions and overwhelm the enemy! Dukkido is a physics-based Action-RTS, featuring large handcrafted levels and dungeons. You've been Zorped in from your edge of reality, and command your Dogs of War to riches, glory, and a good meal. Supports up to 5-player online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3186280/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Sea You Around",
+    "steamId": 4568380,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Sea You Around",
+      "developer": "Brain Syringe Studios LLC",
+      "blurb": "The sea is a gamble—how well do the gods favor you? Command a fleet of monster hunters in a Peggle-lite tactical RPG where your ships are the balls and the boss is the wheel. Manipulate the winds, manage your crew, and bet your life against the Colossi to reclaim a world drowned in Miasma.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568380/a69785283540904f92267ce54dfff53f1e61decd/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Shirohebi and the Tower of Mercy",
+    "steamId": 3644170,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Shirohebi and The Tower of Mercy",
+      "developer": "Levthelion",
+      "blurb": "In this roguelite RPG, Nemesis climbs the Tower of Mercy and discovers its secrets. He can meet and team up with other characters, and learn their reasons for climbing the tower. However, he needs to be cautious as he continues, since an entity is taking his strength away.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3644170/1d52842048d495630b993d7e74aa66c52598c554/header.jpg",
+      "releaseDate": "2026-08-07",
+      "comingSoon": false
+    }
+  },
+  {
+    "name": "SLAMAVERSE",
+    "steamId": 4157090,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "SLAMAVERSE!",
+      "developer": "Flameborn Games",
+      "blurb": "Welcome to the SLAMAVERSE!, a world where everything is wrestling and wrestling is everything! Choose your wrestler, build a deck, and battle against friends and foes in this hard-hitting, tactical deckbuilder. Do you have what it takes to become the champ?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157090/7cbbf699bb3dd9a2e7a054a64f58bedf68d1b4c7/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Smile Run",
+    "steamId": 4545080,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Smile Run",
+      "developer": "Dragonwolf Games LLC",
+      "blurb": "An endless runner with adorable characters. Run through multiple environments with different play styles. Play two modes of either limited time Gift Delivery or endless Ice Cream mode. Multiple levels of increasing difficulty.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4545080/54f0e895836c4a8f2084c19aa179d26e3cbcb7c3/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Steel Seraphim: Proving Grounds",
+    "steamId": 4756670,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "STEEL SERAPHIM: PROVING GROUNDS",
+      "developer": "TYPE THREE INDUSTRIES",
+      "blurb": "STEEL SERAPHIM: PROVING GROUNDS: Play as Aster, a lonely young pilot as he controls a colossal mech to fight off volcanic monsters. In between missions, romance your fellow pilots aboard the massive Faraday Station. Find love, survive in this hybrid third-person shooter/visual novel.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4756670/b80547c5dcda53f8127a6a82be24b62229ebd642/header.jpg",
+      "releaseDate": "2026-06-25",
+      "comingSoon": false
+    }
+  },
+  {
+    "name": "Wraith of the Cards",
+    "steamId": 3963010,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Wraith of the Cards",
+      "developer": "Team Wowasaur",
+      "blurb": "Wraith of the Cards is a turn-based deckbuilding RPG with platforming exploration! Explore the vast halls of a mysterious mansion that has called you forth, and attack your way through enemies using special card magic!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3963010/096d664d9783e03fcc46dde5b1d060e92bc9c74a/header.jpg",
+      "releaseDate": "2026-03-24",
+      "comingSoon": false
+    }
+  },
+  {
+    "name": "Zyndeck VX",
+    "steamId": 2464060,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "ZYNDECK VX: Card Battler",
+      "developer": "Kivicom",
+      "blurb": "ZYNDECK VX is a fast-paced Tactical RPG that fuses real-time grid combat with deck-building strategy. Dash through bullet-hell arenas and build a unique loadout from over 150 VX-Cards. Live the life of Eva, the only human in a school of angels in Heaven. Can you reclaim Eden from the regime?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464060/12bfdf73881ce548bf7c860b4b23a2fbf7d751a3/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Mr. Cloak",
+    "steamId": 3695010,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Mr. Cloak",
+      "developer": "Smoketrail Studios",
+      "blurb": "Be the first to explore the uncharted labyrinth beneath the city of Dravaneth as Mr. Cloak. Use stealth and wit to uncover its secrets, evade deadly traps, and chart your own escape route. Every level has multiple exits, unlocking new paths, areas, and dangers in your journey to survive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695010/d423e0064a9fb4714e3e7bceb1024a59844ae99e/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Space World",
+    "steamId": 1226150,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Space World 2020",
+      "developer": "Justin Park",
+      "blurb": "Space World™ is an educational platform that tests, teaches, and excites players/students with science, technology, engineering, and math games.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1226150/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Phantom Feline",
+    "steamId": 3835880,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Phantom Feline",
+      "developer": "Shady Paw",
+      "blurb": "Play with light and shadow in this Game Boy–inspired puzzle game!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3835880/364b3582d679920c8eeec5598e6f8b5665bea557/header.jpg",
+      "releaseDate": "2025-08-01",
+      "comingSoon": false
+    }
+  },
+  {
+    "name": "Ashcroft",
+    "steamId": 2515360,
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "steam": {
+      "name": "Ashcroft",
+      "developer": "Mosh Jason Games",
+      "blurb": "Ashcroft is a high-intensity Platform Fighter in which you have one hour to fight your way out of a zombie infested city. Are you a bad enough dude to save your friends and get out alive? How many zombies can you punch before they eat you alive?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515360/header.jpg",
+      "releaseDate": null,
+      "comingSoon": true
+    }
+  },
+  {
+    "name": "Bake Me Crazy",
+    "link": "https://gadig.itch.io/bake-me-crazy",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "GMU GADIG",
+    "blurb": null,
+    "fetched": {
+      "title": "Bake Me Crazy",
+      "developer": "GADIG",
+      "blurb": "Flirt by doing what you do best: baking!",
+      "image": "https://img.itch.zone/aW1nLzIyNzkzMzQzLnBuZw==/original/0qVQiW.png"
+    }
+  },
+  {
+    "name": "Bakhtiar",
+    "link": "https://kaboblover.itch.io/bakhtiar",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Ali",
+    "blurb": null,
+    "fetched": {
+      "title": "Bakhtiar",
+      "developer": "Kabob Lover",
+      "blurb": "Play in your browser",
+      "image": "https://img.itch.zone/aW1nLzIxMzk5NzkxLnBuZw==/original/vTpGaW.png"
+    }
+  },
+  {
+    "name": "Ball and Gun",
+    "link": "https://ballandgun.com",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "fetched": {
+      "title": "Ball & Gun | NVZN Studios",
+      "developer": null,
+      "blurb": "Master your jump shot and divine weapons to survive the Ballpocalypse in NVZN Studios",
+      "image": "https://storage.googleapis.com/cnationv034/bng/Main%20Capsule.png"
+    }
+  },
+  {
+    "name": "Base Battles II",
+    "link": "https://trensharo.itch.io/base-battles-ii",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "LAN Line Games",
+    "blurb": null,
+    "fetched": {
+      "title": "Base Battles II",
+      "developer": "Trensharo",
+      "blurb": "A recreation of the classic tactical army-builder",
+      "image": "https://img.itch.zone/aW1nLzE4MzY3NTk3LnBuZw==/original/W9H2Ge.png"
+    }
+  },
+  {
+    "name": "Battle of the Lexicon Lords",
+    "link": "https://fishagon.itch.io/battle-of-the-lexicon-lords",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Fishagon LLC",
+    "blurb": null,
+    "fetched": {
+      "title": "Battle of the Lexicon Lords",
+      "developer": "Fishagon LLC",
+      "blurb": "Master the Lexicon. Save the Realms. Unravel the Wordly Conquest.",
+      "image": "https://img.itch.zone/aW1nLzE1NjA2NTU5LmdpZg==/original/7lCxpt.gif"
+    }
+  },
+  {
+    "name": "Couplit",
+    "link": "https://couplit.io/puzzle-archive",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Benjamin Klopcic",
+    "blurb": null,
+    "fetched": {
+      "title": "Couplit",
+      "developer": null,
+      "blurb": "Solve the daily coupled word scramble",
+      "image": "https://couplit.io/couplit-cover-img.png"
+    }
+  },
+  {
+    "name": "Cursebreakers",
+    "link": "https://www.youtube.com/watch?v=0wBDdAHdHwg",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Don Pigeon Productions",
+    "blurb": null
+  },
+  {
+    "name": "DEADSHOT",
+    "link": "https://gadig.itch.io/deadshot",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "GMU GADIG",
+    "blurb": null,
+    "fetched": {
+      "title": "DEADSHOT",
+      "developer": "GADIG",
+      "blurb": "Play in your browser",
+      "image": "https://img.itch.zone/aW1nLzI0OTQ1OTE4LmpwZw==/original/44f%2Fb4.jpg"
+    }
+  },
+  {
+    "name": "Donut Fryer",
+    "link": "https://talentless-kun.itch.io/donut-fryer",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Sheep and Tiger Co",
+    "blurb": null,
+    "fetched": {
+      "title": "Donut Fryer",
+      "developer": "talentless-kun",
+      "blurb": "Your employer refuses to update the equipment. You are the donut fryer babysitter.",
+      "image": "https://img.itch.zone/aW1nLzE3NjI1NDI2LnBuZw==/original/QfvS3e.png"
+    }
+  },
+  {
+    "name": "Epoch Warriors",
+    "link": "https://freakflaggames.itch.io/epoch-warriors",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Freak Flag Games",
+    "blurb": null,
+    "fetched": {
+      "title": "Epoch Warriors",
+      "developer": "FREAK FLAG GAMES",
+      "blurb": "A cretaceous card battler",
+      "image": "https://img.itch.zone/aW1nLzE2ODYyOTIwLnBuZw==/original/8rGDt9.png"
+    }
+  },
+  {
+    "name": "Even Goblins Fall in Love",
+    "link": "https://skyboygames.itch.io/even-goblins-fall-in-love",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Skyboy Games",
+    "blurb": null,
+    "fetched": {
+      "title": "Even Goblins Fall In Love",
+      "developer": "Skyboy Games",
+      "blurb": "A NES JRPG about a Goblin who Falls in Love with a Princess and goes on a Quest",
+      "image": "https://img.itch.zone/aW1nLzE4OTcwMTg3LnBuZw==/original/D9ChM0.png"
+    }
+  },
+  {
+    "name": "Fetch Quest",
+    "link": "https://hollowmend.itch.io/fetch-quest",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "GMU GADIG",
+    "blurb": null,
+    "fetched": {
+      "title": "Fetch Quest (Game Jam Version)",
+      "developer": "hollowmend",
+      "blurb": "Some dorks play a tabletop game.",
+      "image": "https://img.itch.zone/aW1nLzE5OTA4MDQucG5n/original/t5ejFj.png"
+    }
+  },
+  {
+    "name": "Fleshwalk",
+    "link": "https://lichenlabs.itch.io/fleshwalk-an-experience",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Lichen Labs",
+    "blurb": null,
+    "fetched": {
+      "title": "Fleshwalk: An Experience | Early Access",
+      "developer": "lichen labs 𖦹",
+      "blurb": "Welcome to the land of Karmabog",
+      "image": "https://img.itch.zone/aW1nLzE4MjEyMTE1LnBuZw==/original/osTijp.png"
+    }
+  },
+  {
+    "name": "Fruit Punch",
+    "link": "https://gadig.itch.io/fruit-punch",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "GMU GADIG",
+    "blurb": null,
+    "fetched": {
+      "title": "Fruit Punch",
+      "developer": "GADIG",
+      "blurb": "2D Beat ’em Up where fruit fights in the streets.",
+      "image": "https://img.itch.zone/aW1nLzE3MjQzOTkwLnBuZw==/original/OUkKWu.png"
+    }
+  },
+  {
+    "name": "Gun Man 2",
+    "link": "https://isaac-2.itch.io/gun-man-2",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Isaac",
+    "blurb": null,
+    "fetched": {
+      "title": "Gun Man 2",
+      "developer": "Isaac 2",
+      "blurb": "Wave after wave... Become the last GUNMAN!",
+      "image": "https://img.itch.zone/aW1nLzIxMzIxODg2LnBuZw==/original/90MSAQ.png"
+    }
+  },
+  {
+    "name": "Hold Your Breath DX",
+    "link": "https://jellydogstudio.itch.io/hold-your-breadth-dx",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Jelly Dog Studios",
+    "blurb": null,
+    "fetched": {
+      "title": "Hold Your Breadth DX",
+      "developer": "JellyDogStudio",
+      "blurb": "An attempt at a \"downscale\" of a great puzzle/horror game!!!",
+      "image": "https://img.itch.zone/aW1nLzE3NDE4MzUxLnBuZw==/original/rqkdnf.png"
+    }
+  },
+  {
+    "name": "Penumbras",
+    "link": "https://www.farowlstudios.com/",
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Far Owl Studios",
+    "blurb": null,
+    "fetched": {
+      "title": null,
+      "developer": null,
+      "blurb": null,
+      "image": null
+    }
+  },
+  {
+    "name": "Pivot",
+    "link": "https://www.pivotpuzzle.com/",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": null,
+    "blurb": null,
+    "fetched": {
+      "title": "Pivot - Daily Word Puzzle Game",
+      "developer": null,
+      "blurb": "Challenge yourself with a new word puzzle every day! Find words that connect before or after the pivot word.",
+      "image": "https://via.placeholder.com/1200x630/6366f1/ffffff?text=Pivot+Game"
+    }
+  },
+  {
+    "name": "Plunk",
+    "link": "https://www.youtube.com/watch?v=MD7vTPLla0Y",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "RyanSPetersonGames",
+    "blurb": null
+  },
+  {
+    "name": "Polly Heart Mall Mop",
+    "link": "https://lichenlabs.itch.io/pollyheart-mallmop",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "CYBRJOY Studio",
+    "blurb": null,
+    "fetched": {
+      "title": "Polly Heart: Mall Mop!",
+      "developer": "lichen labs 𖦹, king_kitty, Nami, mx_pixie_xoxo, melena!",
+      "blurb": "Shoplift your way through the mall to get the cutest outfit to wear out later, but watch out for security!",
+      "image": "https://img.itch.zone/aW1nLzE2OTc1NjE5LnBuZw==/original/vkh7Tp.png"
+    }
+  },
+  {
+    "name": "Reading Room VR",
+    "link": "https://www.oudeis.co/projects/vr-reading-room/",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Edward Romano",
+    "blurb": null,
+    "fetched": {
+      "title": "Reading Room VR",
+      "developer": null,
+      "blurb": "Projects and blog posts by Edward Romano",
+      "image": null
+    }
+  },
+  {
+    "name": "Street Food Shuffle",
+    "link": "https://streetfoodshuffle.online/",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Anup Sheshadri and Archana Joshi",
+    "blurb": null,
+    "fetched": {
+      "title": "Street Food Shuffle - Game Night Just Got Extra Masala",
+      "developer": null,
+      "blurb": "A party card game where you draft Indian street food, build winning dishes, and steal cards from your friends. 2-6 players, 5-10 minute rounds, 3 ways to play.",
+      "image": "https://streetfoodshuffle.online/social-card.png"
+    }
+  },
+  {
+    "name": "Swayway",
+    "link": "https://apps.apple.com/us/app/swayway/id6464541681",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Swayday",
+    "blurb": null,
+    "fetched": {
+      "title": "Get Moving! Active Kids Game App - App Store",
+      "developer": null,
+      "blurb": "Download Get Moving! Active Kids Game by Swayday Inc. on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Get Moving!",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/fa/83/6cfa8350-ab45-1e86-96e0-fb36e4949bb6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1200x630wa.jpg"
+    }
+  },
+  {
+    "name": "Too Many Cooks",
+    "link": "https://piescode.net/post.php?id=4nM3eNRD",
+    "status": "in-development",
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Shadow Volume",
+    "blurb": null,
+    "fetched": {
+      "title": "Too Many Cooks",
+      "developer": null,
+      "blurb": "Up to 4 players fight to maintain control over various taco ingredients. Currently one ingredient at a time. Fight to get the taco meat into your oven, to slice the lettuce ball, and grate the cheese. If a player is holding an item that you need, try punching them to get it out of their hands.\r\n\r\nA very early prototype of a cooking game I",
+      "image": "https://piescode.net/posts/4nM3eNRD/thumbnail.png"
+    }
+  },
+  {
+    "name": "Untitled Cat Platformer",
+    "link": "https://maepigeon.itch.io/run-and-jump-adventure",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Mae Pigeon",
+    "blurb": null,
+    "fetched": {
+      "title": "Untitled Platformer Game",
+      "developer": "maepigeon",
+      "blurb": "Play in your browser",
+      "image": "https://img.itch.zone/aW1nLzE4Mjg1NzUzLnBuZw==/original/ZZgIcV.png"
+    }
+  },
+  {
+    "name": "Vesuvius",
+    "link": "https://l1ryx.itch.io/vesuvius",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "Snow Day Games",
+    "blurb": null,
+    "fetched": {
+      "title": "Vesuvius (Legacy Edition)",
+      "developer": "L1Ryx",
+      "blurb": "A surreal metroidvania where you uncover the secrets of a snowy Mt. Vesuvius and its mysterious cult.",
+      "image": "https://img.itch.zone/aW1nLzE5MjYwNDgzLnBuZw==/original/cktCYK.png"
+    }
+  },
+  {
+    "name": "warp!! starlight nightmareverse",
+    "link": "https://www.youtube.com/watch?v=G3MUI_6e3j8",
+    "status": null,
+    "releaseDate": null,
+    "priority": 1,
+    "developer": "msb",
+    "blurb": null
+  }
+]

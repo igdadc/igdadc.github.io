@@ -1,0 +1,304 @@
+@use '../modules/variables' as *;
+
+// Page colors that aren't in variables yet. Same values as the other pages;
+// they're ready to move into modules/_variables.scss.
+$home-line: #e2ddd5;
+$home-muted: #5a5a5a;
+$home-red-text: #b3181f;   // darker red that passes contrast for small text on white
+
+#home {
+
+  // Small red label above headings, same as the other pages.
+  .eyebrow {
+    margin: 0 0 .75rem;
+    font-size: .875rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: $home-red-text;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: $igda-blue;
+  }
+
+  // ---------- banner ----------
+  // The photo is set in the HTML's style attribute, so it can be swapped without touching CSS.
+
+  #banner {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    padding: 0;
+    background-color: rgba($igda-blue, .6);
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    border-bottom: 5px solid $igda-red;
+
+    .banner-content {
+      position: relative;
+      height: 100%;
+      color: white;
+    }
+
+    .banner-text {
+      position: absolute;
+      top: 50%;
+      max-width: 850px;
+      transform: translate(0, -50%);
+
+      h1 {
+        color: white;
+        font-size: 68px;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-shadow: 1px 1px 5px rgba(0, 0, 0, .55);
+      }
+
+      p {
+        color: white;
+        font-size: 22px;
+        text-shadow: 1px 1px 5px black;
+      }
+
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .75rem;
+      }
+    }
+
+    .button-link:hover {
+      border-color: white;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      height: auto;
+      min-height: 560px;
+
+      .banner-text {
+        position: static;
+        transform: none;
+        padding: 60px 0;
+
+        h1 {
+          font-size: 42px;
+        }
+
+        p {
+          font-size: 18px;
+        }
+      }
+    }
+  }
+
+  // ---------- stats (unchanged) ----------
+
+  .igdadc-stats {
+    background: $igda-blue;
+    color: white;
+
+    .event-facts {
+      display: flex;
+      justify-content: center;
+
+      > div {
+        flex: 1;
+        padding: 10px;
+
+        dd {
+          font-size: 40px;
+          font-weight: bold;
+          line-height: 1em;
+          margin: 0;
+        }
+
+        dt {
+          font-size: 20px;
+          font-weight: normal;
+        }
+      }
+    }
+  }
+
+  // ---------- sections ----------
+
+  .main-content {
+    > section {
+      margin: 0;
+      padding: 80px 10px;
+
+      // Alternate backgrounds. Kept first, so the navy partners section wins.
+      &:nth-child(even) {
+        background-color: $igda-offwhite;
+      }
+
+      .intro {
+        max-width: 700px;
+        margin: 0 0 40px;
+      }
+
+      // Meetups & events
+      &.events {
+        .event-types {
+          row-gap: 1.5rem;
+          margin-bottom: 2.5rem;
+        }
+
+        .event-type {
+          height: 100%;
+          padding: 20px;
+          border-radius: 10px;
+          background-color: rgba(25, 25, 25, .64);
+          background-blend-mode: multiply;
+          background-size: cover;
+          background-position: center;
+          text-align: center;
+          transition: background-color .25s ease;
+
+          &:hover {
+            background-color: $igda-red;
+          }
+
+          h3,
+          p {
+            color: white;
+            text-shadow: 1px 1px 1px black;
+          }
+
+          h3 {
+            padding: 10px;
+            background: rgba(0, 0, 0, .42);
+            font-size: 26px;
+            text-transform: uppercase;
+          }
+        }
+
+        .pitch-talk {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: 1.5rem;
+          padding: 30px 50px;
+          border-radius: 10px;
+          background: $igda-blue;
+          color: white;
+
+          h3,
+          p {
+            color: white;
+          }
+
+          p {
+            margin: 0;
+            max-width: 40rem;
+          }
+        }
+      }
+
+      // Local showcases
+      &.local-showcases {
+        .showcase {
+          margin: 0 0 75px;
+          row-gap: 1.5rem;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+
+          img {
+            width: 100%;
+            height: auto;
+          }
+
+          h3 {
+            color: $igda-blue;
+            font-size: 36px;
+          }
+        }
+      }
+
+      // Partners
+      &.partners {
+        background: $igda-blue;
+        text-align: center;
+
+        .eyebrow {
+          color: #ff8a8f;
+        }
+
+        h2,
+        p {
+          color: white;
+        }
+
+        a {
+          color: white;
+          font-weight: 600;
+        }
+
+        .partner-list {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          padding: 20px 0;
+
+          .image {
+            flex: 1 1 12rem;
+            padding: 20px;
+            text-align: center;
+
+            img {
+              display: inline-block;
+              max-width: 250px;
+              width: 100%;
+            }
+          }
+        }
+      }
+
+      // Local groups
+      &.local-groups {
+        .row {
+          row-gap: 2rem;
+        }
+
+        .images {
+          text-align: center;
+
+          .image {
+            display: inline-block;
+            max-width: 175px;
+            width: 100%;
+            border-radius: 50px;
+            overflow: hidden;
+          }
+        }
+      }
+
+      // Monthly schedule
+      &.schedule {
+        .table {
+          max-width: 700px;
+          margin: 1.5rem 0 2rem;
+
+          th {
+            color: $igda-blue;
+          }
+        }
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .event-type {
+      transition: none;
+    }
+  }
+}

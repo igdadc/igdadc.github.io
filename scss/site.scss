@@ -1,0 +1,212 @@
+/*
+ * IGDA DC site styles.
+ * Loaded after styles.css (the Bootstrap theme). Everything specific to this site lives here.
+ */
+
+@use 'base';
+@use 'modules/mixins' as *;
+@use 'modules/variables' as *;
+
+@import url("https://fonts.googleapis.com/css?family=Catamaran:100,200,300,400,500,600,700,800,900");
+@import url("https://fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i");
+@import url("https://fonts.googleapis.com/css?family=Inter:100,100i,300,300i,400,400i,700,700i,900,900i");
+
+:root {
+  --igda-red: #D72027;
+  --navbar-height: 80px;
+  --content-width: 850px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Page layout                                                         */
+/* ------------------------------------------------------------------ */
+
+body {
+  background-color: white;
+}
+
+/* White column in the middle of the red background. */
+.page {
+  //max-width: 1200px;
+  //margin: 0 auto;
+  //padding-top: var(--navbar-height); /* room for the fixed navbar */
+  //background-color: white;
+  //border-style: double;
+  //border-width: 0 10px;
+}
+
+.page-container {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 20px 10px 20px 10px;
+}
+
+.page-content {
+
+  p {
+    color: #646464;
+    font-size: 18px;
+  }
+
+  a {
+    color: base.$igda-red;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .button-link {
+    background: base.$igda-red;
+    border: 2px solid base.$igda-red;
+    border-radius: 5px;
+    box-sizing: border-box;
+    color: white;
+    display: inline-block;
+    font-weight: bold;
+    margin: 5px;
+    padding: 10px;
+    transition: .25s all;
+
+    &:hover {
+      background: transparent;
+      color: base.$igda-red;
+      text-decoration: none;
+    }
+  }
+}
+
+/* Highlighted notice, e.g. "this program is on hiatus". */
+.notice {
+  color: #d72027;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* Brand colors and round social buttons                               */
+/* ------------------------------------------------------------------ */
+
+.facebook {
+  background: #3B5998;
+  border-color: #3B5998;
+}
+
+.twitter {
+  background: #55ACEE;
+  border-color: #55ACEE;
+}
+
+.meetup {
+  background: #e51937;
+  border-color: #e51937;
+}
+
+.discord {
+  background: #7289da;
+  border-color: #7289da;
+}
+
+.facebook, .twitter, .meetup, .discord,
+.facebook:hover, .twitter:hover, .meetup:hover, .discord:hover {
+  color: white;
+}
+
+.meetup:hover, .meetup:active {
+  background: #e51937;
+  border-color: #e51937;
+}
+
+.discord:hover, .discord:active {
+  background: #7289da;
+  border-color: #7289da;
+}
+
+/* Round icon buttons in the footer. */
+.holder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin: 0 5px;
+  font-size: 30px;
+  text-decoration: none;
+  border-radius: 50%;
+}
+
+.holder:hover {
+  opacity: 0.7;
+}
+
+/* ------------------------------------------------------------------ */
+/* Embeds                                                              */
+/* ------------------------------------------------------------------ */
+
+.calendar-embed {
+  display: block;
+  width: 100%;
+  height: 600px;
+  border: 1px solid #777;
+}
+
+.steamframe {
+  display: block;
+  border: none;
+  max-width: 100%;
+}
+
+/* Two-column grid of Steam/itch widgets (one column on small screens). */
+.steam-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 1em;
+  justify-items: center;
+  align-items: center;
+}
+
+.steam-grid.single-column {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 646px) {
+  .steam-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Local groups directory                                              */
+/* ------------------------------------------------------------------ */
+
+.card-group {
+  margin-bottom: 1.5rem;
+}
+
+.card-group > .card,
+.card-group > .card-spacer {
+  width: 18rem;
+}
+
+.card-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Photo gallery (filled in by js/gallery.js)                          */
+/* ------------------------------------------------------------------ */
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.photo-gallery img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
