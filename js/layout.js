@@ -31,12 +31,12 @@
     // external: true opens the link in a new tab.
     // An entry with `items` instead of `href` becomes a dropdown menu.
     const NAV_LINKS = [
-        { label: "DMV Indies",            href: "DMV-indies.html" },
+        { label: "DMV Indies",            href: "dmv-games.html" },
         { label: "Local Game Dev Groups", href: "groups.html" },
         { label: "History",               href: "history.html" },
         { label: "Events",          href: "https://www.meetup.com/igda-dc/", external: true },
         { label: "Discord",         href: "https://discord.gg/upXHsdDuQg",   external: true },
-        { label: "District Arcade", href: "districtarcade.html" }
+        { label: "District Arcade", href: "district-arcade.html" }
     ];
 
     // `name` is both the brand color class (see site.css) and the Font Awesome brand icon.
@@ -120,17 +120,17 @@
                             <div class="links col-lg-4 col-md-12 col-sm-12">
                                 <h3>Links</h3>
                                 <ul>
-                                    <li><a href="DMV-indies.html">DMV Indies</a></li>
-                                    <li><a href="groups.html">Local Game Dev Groups</a></li>
-                                    <li><a href="history.html">History</a></li>
+                                    <li><a href="dmv-games">DMV Indies</a></li>
+                                    <li><a href="groups">Local Game Dev Groups</a></li>
+                                    <li><a href="history">History</a></li>
                                 </ul>
                             </div>    
                                 
                             <div class="links col-lg-4 col-md-12 col-sm-12">
                                 <h3>Events</h3>
                                 <ul>
-                                    <li><a href="districtarcade.html">District Arcade</a></li>
-                                    <li><a href="cherryblossomarcade.html">Cherry Blossom Arcade</a></li>
+                                    <li><a href="district-arcade">District Arcade</a></li>
+                                    <li><a href="cherry-blossom-arcade">Cherry Blossom Arcade</a></li>
                                 </ul>
                             </div>
                             
