@@ -969,7 +969,8 @@ header .navbar-toggler {
   justify-content: center;
   padding: 1rem;
   text-align: center;
-  background: linear-gradient(135deg, rgba(127, 127, 127, 0.25), rgba(127, 127, 127, 0.08));
+  background: #16213a;
+  color: #f7f5f2;
 }
 #district-arcade .game-card-placeholder span, #cherry-blossom-arcade .game-card-placeholder span {
   font-size: 1.4rem;
