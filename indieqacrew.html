@@ -7,49 +7,95 @@
     <link rel="icon" href="images/LogoIconBanner.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/site.css">
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7K6M8ZX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
 </head>
 <body id="page-top">
 <div class="page">
-    <div id="site-navbar"></div>
+    <header class="header">
+        <div class="row">
+
+            <div class="col-3 logo-container">
+                <a class="logo-link" href="/">
+                    <img class="logo" src="images/igdadc-logo.svg"
+                         alt="IGDA DC logo">
+                </a>
+            </div>
+
+            <nav class="nav col-9" aria-label="Main">
+                <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                        aria-label="Open menu">
+                    <span class="toggler-bar" aria-hidden="true"></span>
+                    <span class="toggler-bar" aria-hidden="true"></span>
+                    <span class="toggler-bar" aria-hidden="true"></span>
+                </button>
+
+                <ul class="main-menu" id="main-menu">
+                    <li class="nav-item"><a class="nav-link" href="dmv-games">DMV Indies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="groups">Local Groups</a></li>
+                    <li class="nav-item"><a class="nav-link" href="district-arcade">District Arcade</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="history">History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                            target="_blank" rel="noopener noreferrer">Events</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                           target="_blank" rel="noopener noreferrer">
+                            Join Our Discord
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
 
     <main class="page-content">
-        <p class="notice">
-            Note:<br>
-            As of Nov 2025 Indie QA crew is on permanent hiatus.
-            We were able to provide a lot of useful feedback to devs, however since all the QA work was volunteer based, we would often get inconsistent amounts of feedback from testers.
-            This meant that we couldn't guarantee devs how much feedback we could give them, sometimes it was lot, other times not.
-            The board has been busy working on other events, so we don't have a consistent manager for the group, and we did not want to potentially waste devs time.
-            For future efforts we may need to have some sort of enforcement method or buy in from testers, or have a member whose major responsibility is just managing QA crew.
-        </p>
+        <div class="page-container">
+            <blockquote>
+                <p class="notice">
+                    Note:<br>
+                    As of Nov 2025 Indie QA crew is on permanent hiatus.
+                    We were able to provide a lot of useful feedback to devs, however since all the QA work was volunteer based, we would often get inconsistent amounts of feedback from testers.
+                    This meant that we couldn't guarantee devs how much feedback we could give them, sometimes it was lot, other times not.
+                    The board has been busy working on other events, so we don't have a consistent manager for the group, and we did not want to potentially waste devs time.
+                    For future efforts we may need to have some sort of enforcement method or buy in from testers, or have a member whose major responsibility is just managing QA crew.
+                </p>
+            </blockquote>
 
-        <h2 class="display-4">IGDA DC Indie QA Crew</h2>
-        <p>
-            The Indie QA Crew is an initiative run by the board members of IGDA DC to serve both indie developers in our group and aspiring QA professionals by connecting developers who need game testing with volunteer testers.
-            We hope this initiative helps provide developers with more consistent and relevant feedback when they need it for their game projects and provides volunteers with a professional-level experience of game QA work.
-        </p>
+            <h1 class="display-4">IGDA DC Indie QA Crew</h1>
+            <p>
+                The Indie QA Crew is an initiative run by the board members of IGDA DC to serve both indie developers in our group and aspiring QA professionals by connecting developers who need game testing with volunteer testers.
+                We hope this initiative helps provide developers with more consistent and relevant feedback when they need it for their game projects and provides volunteers with a professional-level experience of game QA work.
+            </p>
 
-        <h2>How To Join</h2>
-        <p>
-            <a href="https://docs.google.com/document/d/1G6-qF_20NA1WMYC_CxCVC6AeLVCRxG1_kA4m4Au5egk/edit?usp=sharing">This Google Doc</a> contains all the information about becoming a tester or submitting a game.
-            The whole process is managed via our <a href="https://discord.gg/upXHsdDuQg">Discord</a> so you should join that if you are interested.
-            If you have any questions about the program post them in the #playtesting channel on our Discord or message one of the board members.
-        </p>
+            <h2>How To Join</h2>
+            <p>
+                <a href="https://docs.google.com/document/d/1G6-qF_20NA1WMYC_CxCVC6AeLVCRxG1_kA4m4Au5egk/edit?usp=sharing">This Google Doc</a> contains all the information about becoming a tester or submitting a game.
+                The whole process is managed via our <a href="https://discord.gg/upXHsdDuQg">Discord</a> so you should join that if you are interested.
+                If you have any questions about the program post them in the #playtesting channel on our Discord or message one of the board members.
+            </p>
 
-        <h2>Games that have participated in Indie QA Crew</h2>
-        <p>These games have received QA feedback via Indie QA Crew:</p>
+            <h2>Games that have participated in Indie QA Crew</h2>
+            <p>These games have received QA feedback via Indie QA Crew:</p>
 
-        <div class="steam-grid">
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/3637630/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://itch.io/embed/3209487" width="475" height="167" title="Emerging Giants by Falling Leaf Games"><a href="https://falling-leaf-games.itch.io/emerging-giants">Emerging Giants by Falling Leaf Games</a></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/1449730/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/2853060/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/3254550/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/3094990/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/2582460/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/2627640/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/2595100/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/2593640/" width="420" height="190" title="Steam widget"></iframe>
-            <iframe class="steamframe" src="https://store.steampowered.com/widget/1820790/" width="420" height="190" title="Steam widget"></iframe>
+            <div class="steam-grid">
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/3637630/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://itch.io/embed/3209487" width="475" height="167" title="Emerging Giants by Falling Leaf Games"><a href="https://falling-leaf-games.itch.io/emerging-giants">Emerging Giants by Falling Leaf Games</a></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/1449730/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/2853060/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/3254550/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/3094990/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/2582460/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/2627640/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/2595100/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/2593640/" width="420" height="190" title="Steam widget"></iframe>
+                <iframe class="steamframe" src="https://store.steampowered.com/widget/1820790/" width="420" height="190" title="Steam widget"></iframe>
+            </div>
         </div>
     </main>
 
