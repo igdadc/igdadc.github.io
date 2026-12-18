@@ -4,7 +4,8 @@
  * filters and search box, then hides games that don't match. Without JavaScript, the controls
  * stay hidden and every game shows.
  *
- * The filter and search go into the URL (dmv-games?filter=coming-soon&q=puzzle),
+ * Filters cover status (Out Now, Coming Soon...), where the game lives (Steam, itch.io, the web)
+ * and the showcase badge. The filter and search go into the URL (dmv-games?filter=itch&q=puzzle),
  * so a filtered view can be shared or bookmarked.
  */
 (function () {
@@ -32,7 +33,7 @@
     function matchesFilter(card) {
         if (filter === "all") return true;
         if (filter === "showcase") return card.dataset.showcase === "true";
-        return card.dataset.status === filter;
+        return card.dataset.status === filter || card.dataset.platform === filter;
     }
 
     function apply() {
