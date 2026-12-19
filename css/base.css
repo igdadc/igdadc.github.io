@@ -1857,4 +1857,148 @@ header .navbar-toggler {
   }
 }
 
+#not-found .game-over {
+  padding: 5rem 0 4rem;
+  background: #16213a;
+  color: white;
+  text-align: center;
+  border-bottom: 6px solid transparent;
+  border-image: linear-gradient(90deg, #bf0d3e 0 16.66%, #ed8b00 0 33.33%, #919d9d 0 50%, #009cde 0 66.66%, #ffd100 0 83.33%, #00b140 0) 1;
+}
+#not-found .game-over .eyebrow {
+  color: rgba(255, 255, 255, 0.7);
+}
+#not-found .game-over h1 {
+  margin: 0.5rem 0 1rem;
+  color: #d72027;
+  font-size: clamp(3rem, 12vw, 7rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+}
+#not-found .game-over .continue {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  animation: blink 1s steps(2, start) infinite;
+}
+#not-found .game-over .countdown {
+  display: inline-block;
+  min-width: 1.5em;
+  margin-left: 0.5rem;
+  color: #ffd100;
+}
+#not-found .game-over .countdown.done {
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+#not-found .game-over .lead {
+  max-width: 36rem;
+  margin: 0 auto 2rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+#not-found .game-over .buttons {
+  margin: 0;
+}
+#not-found .lines {
+  padding: 4rem 0;
+  background: #f7f5f2;
+}
+#not-found .lines h2 {
+  color: #16213a;
+  margin-bottom: 2rem;
+}
+#not-found .line-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#not-found .line a {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: white;
+  color: #16213a;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+#not-found .line a:hover, #not-found .line a:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+#not-found .line strong {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--line);
+  color: var(--line-text);
+  font-size: 1.1rem;
+}
+#not-found .line strong::before {
+  content: "";
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 3px solid var(--line-text);
+  border-radius: 50%;
+  background: var(--line);
+}
+#not-found .line span {
+  padding: 0.75rem 1.25rem 1rem;
+  color: #555;
+  font-size: 0.95rem;
+}
+#not-found .line.red {
+  --line: #bf0d3e;
+  --line-text: white;
+}
+#not-found .line.orange {
+  --line: #ed8b00;
+  --line-text: #16213a;
+}
+#not-found .line.silver {
+  --line: #919d9d;
+  --line-text: #16213a;
+}
+#not-found .line.blue {
+  --line: #009cde;
+  --line-text: #16213a;
+}
+#not-found .line.yellow {
+  --line: #ffd100;
+  --line-text: #16213a;
+}
+#not-found .line.green {
+  --line: #00b140;
+  --line-text: #16213a;
+}
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #not-found .game-over .continue {
+    animation: none;
+  }
+  #not-found .line a {
+    transition: none;
+  }
+  #not-found .line a:hover {
+    transform: none;
+  }
+}
+
 /*# sourceMappingURL=base.css.map */
