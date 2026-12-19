@@ -1,0 +1,183 @@
+@use 'sass:map';
+@use '../modules/variables' as *;
+@use '../modules/mixins' as *;
+
+// Metro line colors, used only on this page.
+$metro-lines: (
+  "red": #bf0d3e,
+  "orange": #ed8b00,
+  "silver": #919d9d,
+  "blue": #009cde,
+  "yellow": #ffd100,
+  "green": #00b140,
+);
+
+#not-found {
+  // Game Over
+  .game-over {
+    padding: 5rem 0 4rem;
+    background: $igda-blue;
+    color: white;
+    text-align: center;
+
+    // Thin Metro stripe along the bottom, one band per line.
+    border-bottom: 6px solid transparent;
+    border-image: linear-gradient(90deg,
+      map.get($metro-lines, "red") 0 16.66%,
+      map.get($metro-lines, "orange") 0 33.33%,
+      map.get($metro-lines, "silver") 0 50%,
+      map.get($metro-lines, "blue") 0 66.66%,
+      map.get($metro-lines, "yellow") 0 83.33%,
+      map.get($metro-lines, "green") 0) 1;
+
+    .eyebrow {
+      color: rgba(white, .7);
+    }
+
+    h1 {
+      margin: .5rem 0 1rem;
+      color: $igda-red;
+      font-size: clamp(3rem, 12vw, 7rem);
+      font-weight: 800;
+      letter-spacing: .08em;
+      line-height: 1;
+      text-transform: uppercase;
+      text-shadow: 4px 4px 0 rgba(black, .35);
+    }
+
+    .continue {
+      margin: 0 0 1.5rem;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      animation: blink 1s steps(2, start) infinite;
+    }
+
+    .countdown {
+      display: inline-block;
+      min-width: 1.5em;
+      margin-left: .5rem;
+      color: map.get($metro-lines, "yellow");
+
+      &.done {
+        margin-left: 1rem;
+        font-size: 1rem;
+      }
+    }
+
+    .lead {
+      max-width: 36rem;
+      margin: 0 auto 2rem;
+      color: rgba(white, .85);
+    }
+
+    .buttons {
+      margin: 0;
+    }
+  }
+
+  // Lines
+  .lines {
+    padding: 4rem 0;
+    background: $igda-offwhite;
+
+    h2 {
+      color: $igda-blue;
+      margin-bottom: 2rem;
+    }
+  }
+
+  .line-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  // Each card: a title band in the line's color, then the description.
+  .line {
+    a {
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 8px;
+      background: white;
+      color: $igda-blue;
+      text-decoration: none;
+      box-shadow: 0 1px 3px rgba(black, .08);
+      transition: transform .15s ease, box-shadow .15s ease;
+
+      &:hover,
+      &:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(black, .12);
+      }
+    }
+
+    strong {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      padding: .75rem 1.25rem;
+      background: var(--line);
+      color: var(--line-text);
+      font-size: 1.1rem;
+
+      // Station dot, like a stop on the Metro map.
+      &::before {
+        content: "";
+        flex: none;
+        width: .9rem;
+        height: .9rem;
+        border: 3px solid var(--line-text);
+        border-radius: 50%;
+        background: var(--line);
+      }
+    }
+
+    span {
+      padding: .75rem 1.25rem 1rem;
+      color: #555;
+      font-size: .95rem;
+    }
+  }
+
+  // Line color and the text color that reads on it.
+  // White only passes contrast on red; navy reads on the other five.
+  @each $name, $color in $metro-lines {
+    .line.#{$name} {
+      --line: #{$color};
+
+      @if $name == "red" {
+        --line-text: white;
+      } @else {
+        --line-text: #{$igda-blue};
+      }
+    }
+  }
+
+  @keyframes blink {
+    to {
+      visibility: hidden;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .game-over .continue {
+      animation: none;
+    }
+
+    .line a {
+      transition: none;
+
+      &:hover {
+        transform: none;
+      }
+    }
+  }
+}
