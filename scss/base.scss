@@ -2,7 +2,6 @@
 @forward "modules/variables";
 @forward "modules/mixins";
 @forward "modules/reset";
-//@forward "modules/typography";
 
 // ─── Layout ────────────────────────────────────────────────
 @forward "layout/header";
@@ -10,7 +9,6 @@
 
 // ─── Components ────────────────────────────────────────────
 @forward "components/nav";
-//@forward "components/buttons";
 
 // ─── Pages ─────────────────────────────────────────────────
 @forward "pages/home";
@@ -18,3 +16,4 @@
 @forward "pages/dmv-indies";
 @forward "pages/groups";
 @forward "pages/history";
+@forward "pages/not-found";

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Game Over: Page Not Found | IGDA DC</title>
+    <meta name="description" content="This page doesn't exist. Continue to IGDA DC's DMV games, District Arcade, local groups, and history.">
+    <meta name="robots" content="noindex">
+    <!-- This page can show up at any address, so every path starts with "/". -->
+    <link rel="icon" href="/images/LogoIconBanner.png">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="header">
+    <div class="row">
+
+        <div class="col-3 logo-container">
+            <a class="logo-link" href="/">
+                <img class="logo" src="/images/igdadc-logo.svg"
+                     alt="IGDA DC logo">
+            </a>
+        </div>
+
+        <nav class="nav col-9" aria-label="Main">
+            <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                    aria-label="Open menu">
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+            </button>
+
+            <ul class="main-menu" id="main-menu">
+                <li class="nav-item"><a class="nav-link" href="/dmv-games">DMV Indies</a></li>
+                <li class="nav-item"><a class="nav-link" href="/groups">Local Groups</a></li>
+                <li class="nav-item"><a class="nav-link" href="/district-arcade">District Arcade</a></li>
+                <li class="nav-item"><a class="nav-link" href="/history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                        target="_blank" rel="noopener noreferrer">Events</a></li>
+                <li class="nav-item">
+                    <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                       target="_blank" rel="noopener noreferrer">
+                        Join Our Discord
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<div id="not-found" class="page">
+
+    <main class="page-content">
+        <!-- Game Over -->
+        <section class="game-over">
+            <div class="page-container">
+                <p class="eyebrow">Error 404 · Page not found</p>
+                <h1>Game Over</h1>
+
+                <p class="continue">
+                    Continue?
+                    <!-- Counted down by js/game-over.js. Without JavaScript it just shows 9. -->
+                    <span class="countdown" aria-hidden="true">9</span>
+                </p>
+
+                <p class="lead">This page doesn't exist, or it moved when we cleaned up the site.</p>
+
+                <p class="buttons">
+                    <a class="button-link" href="/">Yes: back to the homepage</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Lines -->
+        <section class="lines">
+            <div class="page-container">
+                <p class="eyebrow">Or pick a line</p>
+                <h2>Where to next?</h2>
+
+                <ul class="line-list">
+                    <li class="line red">
+                        <a href="/dmv-games">
+                            <strong>DMV Games</strong>
+                            <span>Games made in D.C., Maryland &amp; Virginia</span>
+                        </a>
+                    </li>
+                    <li class="line orange">
+                        <a href="/district-arcade">
+                            <strong>District Arcade</strong>
+                            <span>Our free fall showcase of local games</span>
+                        </a>
+                    </li>
+                    <li class="line silver">
+                        <a href="/cherry-blossom-arcade">
+                            <strong>Cherry Blossom Arcade</strong>
+                            <span>The spring showcase</span>
+                        </a>
+                    </li>
+                    <li class="line blue">
+                        <a href="/groups">
+                            <strong>Local Groups</strong>
+                            <span>Meetups, clubs, and communities near you</span>
+                        </a>
+                    </li>
+                    <li class="line yellow">
+                        <a href="/history">
+                            <strong>History</strong>
+                            <span>Every event since the chapter started</span>
+                        </a>
+                    </li>
+                    <li class="line green">
+                        <a href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">
+                            <strong>Discord</strong>
+                            <span>Found a broken link? Tell us here</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+</div>
+
+<script src="/js/mobile-menu.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/game-over.js" defer></script>
+</body>
+</html>
