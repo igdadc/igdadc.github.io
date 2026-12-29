@@ -6,3 +6,4 @@ exclude:
   - package.json
   - package-lock.json
   - README.md
+  - readme.md
