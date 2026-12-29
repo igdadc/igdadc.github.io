@@ -329,6 +329,24 @@ header .navbar-toggler {
   flex-wrap: wrap;
   gap: 0.75rem;
 }
+#home #banner .banner-text .buttons .button-outline {
+  background-color: white;
+  border: 2px solid white;
+  border-radius: 5px;
+  box-sizing: border-box;
+  color: #d72027;
+  display: inline-block;
+  font-weight: bold;
+  margin: 5px;
+  padding: 10px;
+  transition: 0.25s all;
+  text-decoration: none;
+}
+#home #banner .banner-text .buttons .button-outline:hover, #home #banner .banner-text .buttons .button-outline:focus-visible {
+  background: transparent;
+  border-color: white;
+  color: white;
+}
 #home #banner .button-link:hover {
   border-color: white;
   color: white;
@@ -496,6 +514,71 @@ header .navbar-toggler {
 }
 #home .main-content > section.schedule .table th {
   color: #16213a;
+}
+#home .main-content > section.newsletter {
+  background: white;
+}
+#home .main-content > section.newsletter .newsletter-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem 3rem;
+  padding: 40px 50px;
+  border-radius: 10px;
+  border-left: 6px solid #d72027;
+  background: #f7f5f2;
+}
+#home .main-content > section.newsletter .newsletter-copy {
+  flex: 1 1 22rem;
+  max-width: 36rem;
+}
+#home .main-content > section.newsletter .newsletter-copy h2 {
+  margin-bottom: 0.75rem;
+}
+#home .main-content > section.newsletter .newsletter-copy p:last-child {
+  margin: 0;
+}
+#home .main-content > section.newsletter .newsletter-form {
+  flex: 1 1 22rem;
+  max-width: 30rem;
+}
+#home .main-content > section.newsletter .newsletter-field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+#home .main-content > section.newsletter .newsletter-field input {
+  flex: 1 1 14rem;
+  min-height: 48px;
+  padding: 0 1rem;
+  border: 1px solid #c9c3b8;
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+}
+#home .main-content > section.newsletter .newsletter-field input:focus-visible {
+  outline: 3px solid #d72027;
+  outline-offset: 2px;
+  border-color: #16213a;
+}
+#home .main-content > section.newsletter .newsletter-field button {
+  min-height: 48px;
+  cursor: pointer;
+}
+#home .main-content > section.newsletter .newsletter-trap {
+  position: absolute;
+  left: -5000px;
+}
+#home .main-content > section.newsletter .newsletter-fineprint {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  color: #5a5a5a;
+}
+@media (max-width: 576px) {
+  #home .main-content > section.newsletter .newsletter-box {
+    padding: 30px 24px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   #home .event-type {
