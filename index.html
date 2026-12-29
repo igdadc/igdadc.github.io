@@ -89,10 +89,11 @@
                         community of developers, artists, writers, composers, students, and the game-curious from across
                         D.C., Maryland, and Virginia.</p>
 
-                    <p class="buttons">
+                    <div class="buttons">
                         <a class="button-link" href="https://www.meetup.com/igda-dc/" target="_blank" rel="noopener">Join us on Meetup</a>
                         <a class="button-link" href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">Hop into Discord</a>
-                    </p>
+                        <a class="button-outline" href="#newsletter">Get the Newsletter</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -219,6 +220,35 @@
 
                             <a class="button-link" href="cherry-blossom-arcade">See the 2026 lineup</a>
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Newsletter -->
+            <section class="newsletter" id="newsletter">
+                <div class="page-container">
+                    <div class="newsletter-box">
+                        <div class="newsletter-copy">
+                            <p class="eyebrow">Newsletter</p>
+                            <h2>Never miss a meetup or a showcase</h2>
+                            <p>Upcoming events, calls for District Arcade exhibitors, and new games from DMV developers. About once a month. Unsubscribe anytime.</p>
+                        </div>
+
+                        <!-- Posts straight to Mailchimp, which shows its own confirmation page in a new tab. -->
+                        <form class="newsletter-form" action="https://mc.us5.list-manage.com/subscribe/post?u=4fd99bbe494f98af4350d7dc1&amp;id=a6a60418a5&amp;f_id=00e147edf0" method="post" target="_blank" novalidate>
+                            <label for="newsletter-email" class="visually-hidden">Email address</label>
+                            <div class="newsletter-field">
+                                <input id="newsletter-email" type="email" name="EMAIL" placeholder="you@example.com" autocomplete="email" required>
+                                <button type="submit" class="button-link">Sign up</button>
+                            </div>
+
+                            <!-- Spam trap: real visitors never see or fill this. Mailchimp rejects signups where it has a value. -->
+                            <div class="newsletter-trap" aria-hidden="true">
+                                <input type="text" name="b_4fd99bbe494f98af4350d7dc1_a6a60418a5" tabindex="-1" value="">
+                            </div>
+
+                            <p class="newsletter-fineprint">We'll only use your email for IGDA DC news. Signups are confirmed by email.</p>
+                        </form>
                     </div>
                 </div>
             </section>
