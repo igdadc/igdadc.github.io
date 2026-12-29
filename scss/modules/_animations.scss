@@ -1,0 +1,59 @@
+// Scroll fades and the stats bar. Pairs with js/site-effects.js.
+// Load once from your main site SCSS file:  @use 'partials/animations';   (match your folder name)
+//
+// In the HTML, use the animate.css v3 names plus .animate-on-scroll:
+//   <div class="intro animate-on-scroll fadeInUp">
+//   <div class="col-md-4 animate-on-scroll fadeInUp delay-1">
+//
+// The script adds .animated when the element scrolls into view. Nothing is hidden until
+// the script adds .effects-ready to <html>, so the page is complete without JavaScript.
+
+$fade-duration: .6s;
+$fade-distance: 20px;
+$fade-stagger: .12s;
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY($fade-distance);
+  }
+}
+
+.animated {
+  animation-duration: $fade-duration;
+  animation-timing-function: ease-out;
+  animation-fill-mode: backwards;
+
+  &.fadeIn { animation-name: fadeIn; }
+  &.fadeInUp { animation-name: fadeInUp; }
+
+  // Stagger items that sit side by side.
+  @for $i from 1 through 3 {
+    &.delay-#{$i} { animation-delay: $fade-stagger * $i; }
+  }
+}
+
+.effects-ready .animate-on-scroll:not(.animated):not(.shown) {
+  opacity: 0;
+}
+
+// The stats bar, on every page that has one.
+.igdadc-stats dd {
+  font-variant-numeric: tabular-nums;   // digits keep the same width while counting
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}
+
+@media print {
+  .effects-ready .animate-on-scroll {
+    opacity: 1 !important;
+  }
+}

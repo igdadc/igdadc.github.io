@@ -129,8 +129,7 @@ $home-red-text: #b3181f;   // darker red that passes contrast for small text on 
       justify-content: center;
 
       > div {
-        flex: 1;
-        padding: 10px;
+        padding: 10px 40px;
 
         dd {
           font-size: 40px;
@@ -325,7 +324,6 @@ $home-red-text: #b3181f;   // darker red that passes contrast for small text on 
           justify-content: space-between;
           gap: 2rem 3rem;
           padding: 40px 50px;
-          border-radius: 10px;
           border-left: 6px solid $igda-red;
           background: $igda-offwhite;
         }
