@@ -2,13 +2,16 @@
  * IGDA DC logo – star animation
  * No dependencies. Uses the Web Animations API.
  *
- * Usage: the SVG must be inline in the page (not an <img>), with
+ * The header logo works as a normal <img class="logo" src="images/igdadc-logo.svg">.
+ * Stars inside an <img> can't be animated, so this script swaps in the SVG itself.
+ * If that fails, the <img> just stays. Logos already inline in the page also work:
  *   <svg class="igda-dc-logo"> … <path class="igda-star"> …
  *
- * Optional data attributes on the <svg>:
- *   data-stars="load"   play once when the logo scrolls into view (default)
- *   data-stars="hover"  play on hover / keyboard focus
- *   data-stars="loop"   twinkle repeatedly, every 4 seconds
+ * Optional data-stars attribute on the <img> or <svg>; combine with a space:
+ *   data-stars="load"    play once when the logo scrolls into view
+ *   data-stars="hover"   play on hover / keyboard focus
+ *   data-stars="loop"    twinkle repeatedly, every 4 seconds
+ * Default: "load hover" for the header logo, "load" for inline SVGs.
  */
 (function () {
     'use strict';
@@ -28,18 +31,8 @@
     const STAGGER = 140;    // ms between stars (left, top, right)
     const LOOP_EVERY = 4000;
 
-    function play(stars) {
-        stars.forEach(function (star, i) {
-            star.animate(KEYFRAMES, {
-                duration: DURATION,
-                delay: i * STAGGER,
-                easing: 'cubic-bezier(.34,1.56,.64,1)'
-            });
-        });
-    }
-
     function setup(svg) {
-        const stars = Array.prototype.slice.call(svg.querySelectorAll('.igda-star'));
+        const stars = Array.from(svg.querySelectorAll('.igda-star'));
         if (!stars.length) return;
 
         // Make each star rotate/scale around its own center.
@@ -48,55 +41,83 @@
             s.style.transformOrigin = 'center';
         });
 
-        const mode = svg.getAttribute('data-stars') || 'load';
+        const modes = (svg.getAttribute('data-stars') || 'load').split(/\s+/);
 
-        if (mode === 'hover') {
-            let busy = false;
-            const trigger = function () {
-                if (busy) return;
-                busy = true;
-                play(stars);
-                setTimeout(function () {
-                    busy = false;
-                }, DURATION + STAGGER * stars.length);
-            };
+        // Ignores a new trigger while the stars are still moving.
+        let busy = false;
+        const play = function () {
+            if (busy) return;
+            busy = true;
+            stars.forEach(function (star, i) {
+                star.animate(KEYFRAMES, {
+                    duration: DURATION,
+                    delay: i * STAGGER,
+                    easing: 'cubic-bezier(.34,1.56,.64,1)'
+                });
+            });
+            setTimeout(function () { busy = false; }, DURATION + STAGGER * stars.length);
+        };
+
+        if (modes.includes('hover')) {
             const target = svg.closest('a') || svg;
-            target.addEventListener('mouseenter', trigger);
-            target.addEventListener('focus', trigger);
+            target.addEventListener('mouseenter', play);
+            target.addEventListener('focus', play);
+        }
+
+        const loop = modes.includes('loop');
+        if (!loop && !modes.includes('load')) return;
+
+        if (!('IntersectionObserver' in window)) {
+            play();
             return;
         }
 
         let timer = null;
-        const start = function () {
-            play(stars);
-            if (mode === 'loop' && !timer) {
-                timer = setInterval(function () {
-                    play(stars);
-                }, LOOP_EVERY);
-            }
-        };
-        const stop = function () {
-            clearInterval(timer);
-            timer = null;
-        };
-
-        if (!('IntersectionObserver' in window)) { start(); return; }
-
         const io = new IntersectionObserver(function (entries) {
             entries.forEach(function (e) {
                 if (e.isIntersecting) {
-                    start();
-                    if (mode === 'load') io.disconnect();
-                } else if (mode === 'loop') {
-                    stop(); // don't animate off-screen
+                    play();
+                    if (!loop) io.disconnect();
+                    else if (!timer) timer = setInterval(play, LOOP_EVERY);
+                } else if (loop) {
+                    clearInterval(timer);   // don't animate off-screen
+                    timer = null;
                 }
             });
         }, {threshold: 0.4});
         io.observe(svg);
     }
 
+    // Replaces the header's <img> with the SVG file it points to.
+    function inlineLogo(img) {
+        return fetch(img.src)
+            .then(function (response) {
+                if (!response.ok) throw new Error(response.status);
+                return response.text();
+            })
+            .then(function (source) {
+                const file = new DOMParser().parseFromString(source, 'image/svg+xml');
+                const svg = file.documentElement;
+                if (svg.nodeName !== 'svg' || !svg.querySelector('.igda-star')) return;
+
+                svg.setAttribute('class', img.className + ' igda-dc-logo');
+                svg.setAttribute('data-stars', img.getAttribute('data-stars') || 'load hover');
+                svg.setAttribute('role', 'img');
+                svg.setAttribute('aria-label', img.alt);
+                svg.removeAttribute('aria-labelledby');
+                const title = svg.querySelector('title');
+                if (title) title.remove();   // would show as a tooltip on hover
+
+                const inline = document.importNode(svg, true);
+                img.replaceWith(inline);
+                setup(inline);
+            })
+            .catch(function () { /* keep the <img> */ });
+    }
+
     function init() {
         document.querySelectorAll('svg.igda-dc-logo').forEach(setup);
+        document.querySelectorAll('.header img.logo[src$=".svg"]').forEach(inlineLogo);
     }
 
     if (document.readyState === 'loading') {

@@ -11,6 +11,11 @@
 $menu-breakpoint: 991.98px !default;   // Bootstrap "lg". Must match DESKTOP in js/mobile-menu.js.
 $menu-line: #e2ddd5 !default;
 
+// Sticky header. js/site-effects.js adds .is-compact once the page is scrolled.
+$header-height: 80px;
+$header-compact: 60px;
+$header-speed: .25s ease;
+
 // The menu panel hangs from the bottom of the header, so the header has to be positioned.
 // :where() gives this zero specificity: if your header is already sticky or fixed, yours wins.
 :where(header) {
@@ -21,16 +26,53 @@ header {
   box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.25);
   padding: 10px 0;
 
+  &.header {
+    position: sticky;
+    top: 0;
+    z-index: 1020;   // Bootstrap's layer for sticky elements
+    background: #fbfbfb;
+    transition: padding $header-speed, margin $header-speed;
+
+    .logo {
+      width: auto;
+      transition: height $header-speed;
+    }
+
+    .main-menu {
+      transition: padding $header-speed;
+    }
+  }
+
+  &.is-compact {
+    padding: 6px 0;
+    // Gives back the height the header loses, so the page doesn't jump.
+    margin-bottom: $header-height - $header-compact;
+
+    .logo-container .logo {
+      height: 48px;
+    }
+
+    @media (min-width: 992px) {
+      .main-menu {
+        padding-top: 10px;
+      }
+    }
+  }
+
   >.row {
     max-width: 1200px;
     margin: 0 auto;
   }
 
   .logo-container {
-    .logo {
+    .logo, svg {
       height: 60px;
       max-height: 100%;
       max-width: 100%;
+    }
+
+    svg {
+      max-width: 155px;
     }
   }
 
@@ -96,6 +138,8 @@ header {
         left: 0;
         right: 0;
         z-index: 1000;
+        max-height: calc(100vh - #{$header-compact});   // scrolls on short screens, now that the header is sticky
+        overflow-y: auto;
         flex-direction: column;
         margin: 0;
         padding: .5rem 1rem 1rem;
@@ -145,6 +189,9 @@ header {
   }
 
   @media (prefers-reduced-motion: reduce) {
+    &.header,
+    &.header .logo,
+    &.header .main-menu,
     .toggler-bar {
       transition: none;
     }
