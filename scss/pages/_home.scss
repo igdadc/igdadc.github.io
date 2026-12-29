@@ -69,6 +69,27 @@ $home-red-text: #b3181f;   // darker red that passes contrast for small text on 
         display: flex;
         flex-wrap: wrap;
         gap: .75rem;
+
+        .button-outline {
+          background-color: white;
+          border: 2px solid white;
+          border-radius: 5px;
+          box-sizing: border-box;
+          color: $igda-red;
+          display: inline-block;
+          font-weight: bold;
+          margin: 5px;
+          padding: 10px;
+          transition: .25s all;
+          text-decoration: none;
+
+          &:hover,
+          &:focus-visible {
+            background: transparent;
+            border-color: white;
+            color: white;
+          }
+        }
       }
     }
 
@@ -290,6 +311,84 @@ $home-red-text: #b3181f;   // darker red that passes contrast for small text on 
 
           th {
             color: $igda-blue;
+          }
+        }
+      }
+
+      &.newsletter {
+        background: white;
+
+        .newsletter-box {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: 2rem 3rem;
+          padding: 40px 50px;
+          border-radius: 10px;
+          border-left: 6px solid $igda-red;
+          background: $igda-offwhite;
+        }
+
+        .newsletter-copy {
+          flex: 1 1 22rem;
+          max-width: 36rem;
+
+          h2 {
+            margin-bottom: .75rem;
+          }
+
+          p:last-child {
+            margin: 0;
+          }
+        }
+
+        .newsletter-form {
+          flex: 1 1 22rem;
+          max-width: 30rem;
+        }
+
+        .newsletter-field {
+          display: flex;
+          flex-wrap: wrap;
+          gap: .75rem;
+
+          input {
+            flex: 1 1 14rem;
+            min-height: 48px;
+            padding: 0 1rem;
+            border: 1px solid #c9c3b8;
+            border-radius: 8px;
+            background: white;
+            font: inherit;
+
+            &:focus-visible {
+              outline: 3px solid $igda-red;
+              outline-offset: 2px;
+              border-color: $igda-blue;
+            }
+          }
+
+          button {
+            min-height: 48px;
+            cursor: pointer;
+          }
+        }
+
+        .newsletter-trap {
+          position: absolute;
+          left: -5000px;
+        }
+
+        .newsletter-fineprint {
+          margin: .75rem 0 0;
+          font-size: .875rem;
+          color: #5a5a5a;
+        }
+
+        @media (max-width: 576px) {
+          .newsletter-box {
+            padding: 30px 24px;
           }
         }
       }
