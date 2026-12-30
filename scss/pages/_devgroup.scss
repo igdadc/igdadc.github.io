@@ -1,0 +1,234 @@
+@use '../modules/variables' as *;
+
+// Page colors that aren't in variables yet. Same values as the other pages.
+$dev-line: #e2ddd5;
+$dev-red-text: #b3181f;   // darker red that passes contrast for small text on white
+
+#devgroup {
+
+  // Small red label above headings, same as the other pages.
+  .eyebrow {
+    margin: 0 0 .75rem;
+    font-size: .875rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: $dev-red-text;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: $igda-blue;
+  }
+
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+  }
+
+  .button-outline {
+    display: inline-block;
+    box-sizing: border-box;
+    margin: 5px;
+    padding: 10px;
+    border: 2px solid currentColor;
+    border-radius: 5px;
+    color: $igda-blue;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .25s all;
+
+    &:hover,
+    &:focus-visible {
+      background: $igda-blue;
+      border-color: $igda-blue;
+      color: white;
+    }
+  }
+
+  // ---------- intro ----------
+
+  .devgroup-hero {
+    padding: 4rem 10px 2.5rem;
+    background: $igda-offwhite;
+    border-bottom: 5px solid $igda-red;
+
+    h1 {
+      max-width: 52rem;
+      margin: 0 0 1.25rem;
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      color: $igda-blue;
+    }
+
+    p {
+      max-width: 42rem;
+    }
+
+    .lead {
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+
+    .buttons {
+      margin: 1.5rem 0 0 -5px;   // lines the first button up with the text
+    }
+  }
+
+  // ---------- steps ----------
+
+  .devgroup-steps {
+    padding: 60px 10px;
+  }
+
+  .step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .step-card {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.75rem;
+    background: white;
+    border: 1px solid $dev-line;
+    border-top: 4px solid $igda-blue;
+    border-radius: 14px;
+
+    @media (max-width: 560px) {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }
+
+  .step-number {
+    display: flex;
+    flex: 0 0 48px;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: $igda-red;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .step-body {
+    min-width: 0;
+    max-width: 52rem;
+
+    h3 {
+      margin: 0 0 .75rem;
+      font-size: 1.5rem;
+      line-height: 1.25;
+      color: $igda-blue;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      margin-bottom: .5rem;
+      font-weight: 600;
+      color: $igda-blue;
+    }
+  }
+
+  .step-goals {
+    margin: 0;
+    padding-left: 1.25rem;
+    list-style: disc;
+    font-size: 18px;
+    color: #646464;
+
+    li::marker {
+      color: $igda-red;
+    }
+  }
+
+  // ---------- demo targets ----------
+
+  .devgroup-targets {
+    padding: 60px 10px;
+    background: $igda-offwhite;
+    scroll-margin-top: 4rem;   // clears the fixed header when linked to
+
+    .table {
+      max-width: 700px;
+      margin: 1.5rem 0 0;
+
+      th {
+        color: $igda-blue;
+      }
+
+      a {
+        color: $dev-red-text;
+        font-weight: 600;
+      }
+    }
+  }
+
+  // ---------- closing call to action ----------
+
+  .devgroup-cta {
+    padding: 60px 10px;
+    background: $igda-blue;
+    border-top: 5px solid $igda-red;
+
+    .page-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .eyebrow {
+      color: #ff8a8f;
+    }
+
+    h2 {
+      margin-bottom: .5rem;
+      font-size: 2rem;
+      color: white;
+    }
+
+    p:not(.eyebrow) {
+      max-width: 40rem;
+      margin: 0;
+      color: #c9cfdc;
+    }
+
+    code {
+      color: white;
+    }
+
+    .button-outline {
+      color: white;
+
+      &:hover,
+      &:focus-visible {
+        background: white;
+        border-color: white;
+        color: $igda-blue;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button-outline {
+      transition: none;
+    }
+  }
+}

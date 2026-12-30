@@ -2020,6 +2020,190 @@ header .navbar-toggler {
   }
 }
 
+#devgroup .eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b3181f;
+}
+#devgroup h2 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  line-height: 1.1;
+  color: #16213a;
+}
+#devgroup .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+#devgroup .button-outline {
+  display: inline-block;
+  box-sizing: border-box;
+  margin: 5px;
+  padding: 10px;
+  border: 2px solid currentColor;
+  border-radius: 5px;
+  color: #16213a;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.25s all;
+}
+#devgroup .button-outline:hover, #devgroup .button-outline:focus-visible {
+  background: #16213a;
+  border-color: #16213a;
+  color: white;
+}
+#devgroup .devgroup-hero {
+  padding: 4rem 10px 2.5rem;
+  background: #f7f5f2;
+  border-bottom: 5px solid #d72027;
+}
+#devgroup .devgroup-hero h1 {
+  max-width: 52rem;
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #16213a;
+}
+#devgroup .devgroup-hero p {
+  max-width: 42rem;
+}
+#devgroup .devgroup-hero .lead {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+#devgroup .devgroup-hero .buttons {
+  margin: 1.5rem 0 0 -5px;
+}
+#devgroup .devgroup-steps {
+  padding: 60px 10px;
+}
+#devgroup .step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+#devgroup .step-card {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.75rem;
+  background: white;
+  border: 1px solid #e2ddd5;
+  border-top: 4px solid #16213a;
+  border-radius: 14px;
+}
+@media (max-width: 560px) {
+  #devgroup .step-card {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+#devgroup .step-number {
+  display: flex;
+  flex: 0 0 48px;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #d72027;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+#devgroup .step-body {
+  min-width: 0;
+  max-width: 52rem;
+}
+#devgroup .step-body h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  color: #16213a;
+}
+#devgroup .step-body p:last-child {
+  margin-bottom: 0;
+}
+#devgroup .step-body .step-label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #16213a;
+}
+#devgroup .step-goals {
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: disc;
+  font-size: 18px;
+  color: #646464;
+}
+#devgroup .step-goals li::marker {
+  color: #d72027;
+}
+#devgroup .devgroup-targets {
+  padding: 60px 10px;
+  background: #f7f5f2;
+  scroll-margin-top: 4rem;
+}
+#devgroup .devgroup-targets .table {
+  max-width: 700px;
+  margin: 1.5rem 0 0;
+}
+#devgroup .devgroup-targets .table th {
+  color: #16213a;
+}
+#devgroup .devgroup-targets .table a {
+  color: #b3181f;
+  font-weight: 600;
+}
+#devgroup .devgroup-cta {
+  padding: 60px 10px;
+  background: #16213a;
+  border-top: 5px solid #d72027;
+}
+#devgroup .devgroup-cta .page-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+#devgroup .devgroup-cta .eyebrow {
+  color: #ff8a8f;
+}
+#devgroup .devgroup-cta h2 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  color: white;
+}
+#devgroup .devgroup-cta p:not(.eyebrow) {
+  max-width: 40rem;
+  margin: 0;
+  color: #c9cfdc;
+}
+#devgroup .devgroup-cta code {
+  color: white;
+}
+#devgroup .devgroup-cta .button-outline {
+  color: white;
+}
+#devgroup .devgroup-cta .button-outline:hover, #devgroup .devgroup-cta .button-outline:focus-visible {
+  background: white;
+  border-color: white;
+  color: #16213a;
+}
+@media (prefers-reduced-motion: reduce) {
+  #devgroup .button-outline {
+    transition: none;
+  }
+}
+
 #not-found .game-over {
   padding: 5rem 0 4rem;
   background: #16213a;

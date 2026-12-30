@@ -3,87 +3,224 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>IGDA DC 2026 Dev Accountability Group</title>
+    <title>Dev Accountability Group 2026 | IGDA DC</title>
+    <meta name="description" content="Set a yearly goal for your game and work toward it alongside other DMV developers. Weekly progress logs, monthly online check-ins, and a showcase to aim for.">
+    <link rel="canonical" href="https://www.igdadc.org/devgroup">
     <link rel="icon" href="images/LogoIconBanner.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/site.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IGDA DC">
+    <meta property="og:title" content="IGDA DC 2026 Dev Accountability Group">
+    <meta property="og:description" content="Set a yearly goal for your game and work toward it alongside other DMV developers. Weekly progress logs, monthly online check-ins, and a showcase to aim for.">
+    <meta property="og:url" content="https://www.igdadc.org/devgroup">
+    <meta property="og:image" content="https://www.igdadc.org/images/LogoBanner.png">
+    <meta property="og:image:alt" content="IGDA DC logo">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P7K6M8ZX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
 </head>
-<body id="page-top">
-<div class="page">
-    <div id="site-navbar"></div>
+<body>
+<header class="header">
+    <div class="row">
 
+        <div class="col-3 logo-container">
+            <a class="logo-link" href="/">
+                <img class="logo" src="images/igdadc-logo.svg"
+                     alt="IGDA DC logo">
+            </a>
+        </div>
+
+        <nav class="nav col-9" aria-label="Main">
+            <button class="navbar-toggler" type="button" aria-controls="main-menu" aria-expanded="false"
+                    aria-label="Open menu">
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+                <span class="toggler-bar" aria-hidden="true"></span>
+            </button>
+
+            <ul class="main-menu" id="main-menu">
+                <li class="nav-item"><a class="nav-link" href="dmv-games">DMV Indies</a></li>
+                <li class="nav-item"><a class="nav-link" href="groups">Local Groups</a></li>
+                <li class="nav-item"><a class="nav-link" href="district-arcade">District Arcade</a></li>
+                <li class="nav-item"><a class="nav-link" href="history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.meetup.com/igda-dc/"
+                                        target="_blank" rel="noopener noreferrer">Events</a></li>
+                <li class="nav-item">
+                    <a class="nav-link discord-link" href="https://discord.gg/upXHsdDuQg"
+                       target="_blank" rel="noopener noreferrer">
+                        Join Our Discord
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<div id="devgroup" class="page">
     <main class="page-content">
-        <h2 class="display-4">IGDA DC 2026 Dev Accountability Group</h2>
-        <p>
-            This year we want to help people within our group work on and complete longer term projects.
-            We want to run an accountability group where people can set a yearly goal and work towards that goal with other devs.
-            The goal of the group is to help each other work on games, and to get developers more comfortable with actually showing their work.
-        </p>
 
-        <h2>How to participate:</h2>
+        <!-- Intro -->
+        <section class="devgroup-hero">
+            <div class="page-container">
+                <p class="eyebrow">Accountability group</p>
+                <h1>IGDA DC 2026 Dev Accountability Group</h1>
 
-        <h3>Step 1: Pick a project to work on</h3>
-        <p>
-            Pick a longer term project to focus on for the year and set some goals for it. One of those goals should involve showcasing it at an event.
-            The goals do not need to last all year, and can be changed if you want to pivot. There will be a forum channel in the Discord where you can list your goals.
-        </p>
-        <p>Here are some example goals:</p>
-        <ul>
-            <li>Learn a new engine and complete a game jam with it</li>
-            <li>Prototype an idea you've never tried before</li>
-            <li>Return to an old project and improve it</li>
-            <li>Get a Steam page created for your game</li>
-            <li>Show your game at an in person event</li>
-        </ul>
+                <p class="lead">This year we want to help people within our group work on and complete longer term projects.</p>
 
-        <h3>Step 2: Log progress with a Discord bot</h3>
-        <p>
-            We have created a Discord bot that you can register with. The goal is to log at least one update per week by @ing the bot.
-            For example, if you make some progress on your combat system you would make a post about it on the Discord and @ the bot.
-            The bot will then register the log and keep track of how many logs you've made over the year and what your current weekly streak is.
-            We may also gamify the bot in some way and issue weekly challenges to earn points (just for bragging rights).
-        </p>
+                <p>We are running an accountability group where people can set a yearly goal and work towards that goal with other devs. The goal of the group is to help each other work on games, and to get developers more comfortable with actually showing their work.</p>
 
-        <h3>Step 3: Monthly online check-in meetings</h3>
-        <p>
-            We will host an online meeting over the weekend where participants can sign up to show what they worked on for the month and check in.
-            Some of the meetings may also start with presentations or tutorials about project management.
-            These meetings will also serve as an opportunity to onboard new people.
-        </p>
+                
+                <h3>How To Start</h3>
+                <ol style="list-style-type: decimal;">
+                    <li><a href="https://discord.gg/upXHsdDuQg">Join our Discord</a></li>
+                    <li>Register for the group with the <b>/Register</b> command</li>
+                    <li>Add your yearly goals and targets to the <b>#accountability-goals</b> channel</li>
+                    <li>Attend an <a href="">online checkin meeting via meetup</a>, or post questions in the <b>#accountability</b> channel</li>
+                </ol>
 
-        <h3>Step 4: Aim for a demo target and showcase your game</h3>
-        <p>
-            Ultimately one of your goals should be to demo at a specific event. You should set your goals around targeting that event and have a functional demo ready by the time the event comes around.
-            This is the ultimate goal of the group. Participants will have priority to demo at either of the 2 showcases IGDA DC hosts.
-        </p>
 
-        <h2>Demo Targets</h2>
-        <ul>
-            <li><b>Itch Demo Fest</b> - Submissions close February 27th, showcase after that</li>
-            <li><b>Cherry Blossom Arcade</b> - April/May</li>
-            <li><b>Steam Summer Next Fest</b> - Date TBA</li>
-            <li><b>Enoch Pratt Showcase</b> - June/July</li>
-            <li><b>MAGFest Submissions</b> - August/September</li>
-            <li><b>Steam October Next Fest</b> - Date TBA</li>
-            <li><b>District Arcade</b> - November</li>
-        </ul>
+            </div>
+        </section>
 
-        <h2>How to Participate</h2>
-        <p>
-            Join our <a href="https://discord.gg/upXHsdDuQg">Discord</a> and register for the group with the <code>/register</code> command.
-            Once you have decided on a project, make a post in the Yearly Goals forum channel and list all the goals you have for it.
-            Then you can start logging progress. Ask any questions in the #accountability channel.
-        </p>
+        <!-- Steps -->
+        <section class="devgroup-steps" aria-labelledby="steps-heading">
+            <div class="page-container">
+                <h2 id="steps-heading">How to participate</h2>
 
-        <h2>Relevant Links</h2>
-        <ul>
-            <li><a href="https://discord.gg/upXHsdDuQg">Our Discord</a></li>
-            <li><a href="https://github.com/josfeldmann/Discord-Accountability-Bot">Source Code for the Accountability Bot</a></li>
-        </ul>
+                <ol class="step-list">
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">1</span>
+                        <div class="step-body">
+                            <h3>Pick yearly goals</h3>
+                            <p>Pick a longer term project or set of goals to focus on for the year. One of those goals should involve showcasing a game at an event. The goals do not need to last all year, and can be changed if you want to pivot. There will be a forum channel in the Discord where you can list your project and goals.</p>
+                            <p class="step-label">Here are some example goals:</p>
+                            <ul class="step-goals">
+                                <li>Learn a new engine and complete a game jam with it</li>
+                                <li>Prototype an idea you've never tried before</li>
+                                <li>Return to an old project and improve it</li>
+                                <li>Get a Steam page created for your game</li>
+                                <li>Show your game at an in person event</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">2</span>
+                        <div class="step-body">
+                            <h3>Select "Targets" to showcase your game at</h3>
+                            <p>Ultimately one of your goals should be to demo at a specific event. You should set your goals around targeting that event and have a functional demo ready by the time the event comes around.</p>
+                            <p>This is the ultimate goal of the group. Participants will have priority to demo at either of the 2 showcases IGDA DC hosts.</p>
+                     
+                        <h4 id="targets-heading">2027 Targets</h4>
+
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th scope="col">Event</th>
+                            <th scope="col">When</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Itch Demo Fest</td>
+                            <td>Submissions close February 27th, showcase after that</td>
+                        </tr>
+                        <tr>
+                            <td><a href="cherry-blossom-arcade">Cherry Blossom Arcade</a></td>
+                            <td>April/May</td>
+                        </tr>
+                        <tr>
+                            <td>Steam Summer Next Fest</td>
+                            <td>Date TBA</td>
+                        </tr>
+                        <tr>
+                            <td>Enoch Pratt Showcase</td>
+                            <td>June/July</td>
+                        </tr>
+                        <tr>
+                            <td>MAGFest Submissions</td>
+                            <td>August/September</td>
+                        </tr>
+                        <tr>
+                            <td>Steam October Next Fest</td>
+                            <td>Date TBA</td>
+                        </tr>
+                        <tr>
+                            <td><a href="district-arcade">District Arcade</a></td>
+                            <td>November</td>
+                        </tr>
+                    </tbody>
+                </table>
+                   </div>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">3</span>
+                        <div class="step-body">
+                            <h3>Monthly online check-in meetings</h3>
+                            <p>We will host an online meeting over the weekend where participants can sign up to show what they worked on for the month and check in. Some of the meetings may also start with presentations or tutorials about project management. These meetings will also serve as an opportunity to onboard new people.</p>
+                        </div>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">4</span>
+                        <div class="step-body">
+                            <h3>Log progress with a Discord bot</h3>
+                            <p>We have created a Discord bot that you can register with. The goal is to log at least one update per week by @ing the bot. For example, if you make some progress on your combat system you would make a post about it on the Discord and @ the bot.</p>
+                            <p>The bot will then register the log and keep track of how many logs you've made over the year and what your current weekly streak is. We may also gamify the bot in some way and issue weekly challenges to earn points (just for bragging rights).</p>
+                        </div>
+                    </li>
+
+                    <li class="step-card">
+                        <span class="step-number" aria-hidden="true">5</span>
+                        <div class="step-body">
+                            <h3>Earn points by participating in the group</h3>
+                            <p>Logging your progress and attending events will earn you points. For now the points are just for bragging rights but we may develop some system to further gamify them</p>
+                            <ul style = "list-style-type: square;list-style-position: outside;">
+                                <li>Logging weekly progress - <b>10 Points + 1-5 extra</b> (based on streak)</li>
+                                <li>Attending Game Dev Night, Working Session, or Online meeting - <b>5 points</b></li>
+                                <li>Public Playtesting @ large event- <b>20 points</b></li>
+                            <ul>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Demo targets -->
+        <section class="devgroup-targets" id="demo-targets" aria-labelledby="targets-heading">
+            <div class="page-container">
+                
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="devgroup-cta">
+            <div class="page-container">
+                <div>
+                    <p class="eyebrow">Get started</p>
+                    <h2>Ready to join?</h2>
+                    <p>Join our Discord and register for the group with the <code>/register</code> command. Once you have decided on a project, make a post in the Yearly Goals forum channel and list all the goals you have for it. Then you can start logging progress. Ask any questions in the #accountability channel.</p>
+                </div>
+                <div class="buttons">
+                    <a class="button-link" href="https://discord.gg/upXHsdDuQg" target="_blank" rel="noopener">Join our Discord</a>
+                    <a class="button-outline" href="https://github.com/josfeldmann/Discord-Accountability-Bot" target="_blank" rel="noopener">Bot source code</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>
 </div>
+
+<script src="js/igda-logo.js"></script>
+<script src="js/site-effects.js"></script>
+<script src="js/mobile-menu.js"></script>
 <script src="js/layout.js"></script>
+
 </body>
 </html>
